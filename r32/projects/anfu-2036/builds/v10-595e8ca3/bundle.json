@@ -1,0 +1,4137 @@
+{
+  "schema": "kuro.workspace.bundle/2",
+  "engineName": "Kuro Studio Workspace Engine",
+  "projectId": "anfu-2036",
+  "templateId": "anfu-city-6face",
+  "capabilities": {
+    "sixFaceSphere": true,
+    "cityStreaming": true,
+    "dongguDistrict": true,
+    "ridingVehicle": true,
+    "transitBus": true,
+    "firstPersonCombat": true,
+    "customSceneKit": "none"
+  },
+  "contentVersion": "v10-595e8ca3",
+  "builtAt": "2026-12-28T08:26:55.303Z",
+  "draftId": "draft.anfu.donggu1227",
+  "draftHash": "595e8ca3143f78e8810b05e496b6be0ab598315d924b812fb1224aeb522ebcf2",
+  "assetPackHash": "0352f95cfd35fefeb51e8c07fd5c27f42ea7227d8a357a2bbfc7f76996bb47a8",
+  "projectTitle": "ANFU // 2036 东谷中心区与六面全城",
+  "label": "东谷 · 两岸共享路面与连续步行",
+  "visualBaseline": {
+    "id": "donggu-glass-1227-s17",
+    "label": "第 17 节完整稿 · 东谷四层工作室与弧梯双花园",
+    "sourceRef": "outputs/donggu-glass-1227/source/data/arc.glb"
+  },
+  "combatConfig": {
+    "fovDeg": 62,
+    "adsFovDeg": 46,
+    "magSize": 8,
+    "fireIntervalMs": 210,
+    "reloadOutMs": 420,
+    "reloadInMs": 480,
+    "recoilPitchDeg": 1.65,
+    "headBobEnabled": true,
+    "demoTargets": false,
+    "targets": [
+      {
+        "id": "tgt.oside.alley_plate",
+        "label": "黑胶税街口测声靶板",
+        "siteId": "site.donggu.oside",
+        "x": 365,
+        "y": 1.48,
+        "z": -51.6,
+        "yaw": 0,
+        "material": "metal",
+        "radius": 0.34
+      },
+      {
+        "id": "tgt.melt.corner_plate",
+        "label": "摇钱牛广场声学标定板",
+        "siteId": "site.donggu.melt",
+        "x": 391.7,
+        "y": 1.48,
+        "z": -11.4,
+        "yaw": 0,
+        "material": "metal",
+        "radius": 0.34
+      },
+      {
+        "id": "tgt.river.quay_plate",
+        "label": "南岸码头回声板",
+        "siteId": "site.donggu.river",
+        "x": 394.5,
+        "y": 1.45,
+        "z": 66.2,
+        "yaw": 3.141592653589793,
+        "material": "metal",
+        "radius": 0.34
+      }
+    ]
+  },
+  "assetManifest": [
+    {
+      "id": "donggu-glass-1227-s17",
+      "path": "outputs/donggu-glass-1227/source/data/arc.glb",
+      "kind": "visual-baseline",
+      "usage": "runtime",
+      "bytes": 1329180,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "50928bf5428a12f11172a86eb3d2112039cb48adcfbb14861c516b98c6a59fff"
+    },
+    {
+      "id": "studio.edition.l1",
+      "path": "/studio-edition/6be4a1f071d5.pack",
+      "kind": "studio-edition",
+      "usage": "runtime",
+      "bytes": 393655,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "6be4a1f071d565fc5d3c442fb79bb832e6ee614708aebdd9350a0df2d9a766f7"
+    },
+    {
+      "id": "studio.edition.l2",
+      "path": "/studio-edition/7cbadf174637.pack",
+      "kind": "studio-edition",
+      "usage": "runtime",
+      "bytes": 1231606,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "7cbadf1746379e940aad3ae5eb5e0de17939f3853f24f84a8a759246d3017945"
+    },
+    {
+      "id": "studio.edition.l3",
+      "path": "/studio-edition/fd872f1700e8.pack",
+      "kind": "studio-edition",
+      "usage": "runtime",
+      "bytes": 644984,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "fd872f1700e839ce4ce5fbe2259c2ad5ad6d7e3dcab9501f754287d2d766b9ef"
+    },
+    {
+      "id": "studio.edition.l4",
+      "path": "/studio-edition/42e2f6dabc7b.pack",
+      "kind": "studio-edition",
+      "usage": "runtime",
+      "bytes": 671737,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "42e2f6dabc7b64745f2884a5504a8ec7ecc9e979ecb1ed8c3547898f7dc4116c"
+    },
+    {
+      "id": "shader.donggu.night_lights",
+      "path": "outputs/donggu-glass-1227/source/lights.glsl",
+      "kind": "shared-shader",
+      "usage": "source-reference",
+      "bytes": 2081,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true
+    },
+    {
+      "id": "shader.donggu.window_spill",
+      "path": "outputs/donggu-glass-1227/source/spill.glsl",
+      "kind": "shared-shader",
+      "usage": "source-reference",
+      "bytes": 1026,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true
+    },
+    {
+      "id": "actor.kuro_r718",
+      "path": "/city-packs/d58a5bc7e11d.pack",
+      "kind": "core-actor",
+      "usage": "runtime",
+      "bytes": 1398159,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "d58a5bc7e11d5196f5fab24a3e6689c4dfa981e53ed6c0d4eea63c276a9f5cb1"
+    },
+    {
+      "id": "vehicle.muxi_bike",
+      "path": "/bike-assets/muxi.glb.gz",
+      "kind": "vehicle",
+      "usage": "runtime",
+      "bytes": 904379,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "e7bd34a5679e5f92ebcd6e384c14ee675d5e4a8e127a7ff0ffe0d48c799d7e12"
+    },
+    {
+      "id": "vehicle.muxi_pedal",
+      "path": "/bike-assets/pedal.glb.gz",
+      "kind": "vehicle",
+      "usage": "runtime",
+      "bytes": 7579,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "4f335112e79b1266abc667f5079d056e68f0ef853e157c5f5f319ef36d46de8a"
+    },
+    {
+      "id": "transit.bus_36",
+      "path": "/city-packs/f31c3e62034d.pack",
+      "kind": "transit",
+      "usage": "runtime",
+      "bytes": 53377,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "f31c3e62034d13ccd6f83d66a760e73c08d4479b48bbf095e5671c4623850a13"
+    },
+    {
+      "id": "prop.edition07",
+      "path": "/edition07/edition07.glb",
+      "kind": "edition-prop",
+      "usage": "runtime",
+      "bytes": 359852,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "4df703c62bb100d601afe4efb27bb16b9688eed7988f6c69c3d900bd570c4920"
+    },
+    {
+      "id": "mounts.registry",
+      "path": "/mounts/registry.json",
+      "kind": "edition-prop",
+      "usage": "runtime",
+      "bytes": 13,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "7d3241dc40dd6188db7fe3f1971a81882399db71236499e2a61dbb9712006172"
+    },
+    {
+      "id": "vehicle.pod01_parked",
+      "path": "/city-packs/733833627696.pack",
+      "kind": "vehicle",
+      "usage": "runtime",
+      "bytes": 50759,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "7338336276961503fa2ce9e796fecaac4800e134ae7d3d1813b521bf3631bf22"
+    },
+    {
+      "id": "resident.cast.runtime_manifest",
+      "path": "/donggu-cast/runtime.json",
+      "kind": "resident-actor",
+      "usage": "runtime",
+      "bytes": 5726,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "6a8511632a0921081c794111712f597d4e87888aaf60e04715075dd54c7a54e0"
+    },
+    {
+      "id": "fauna.bulbul",
+      "path": "/fauna/bulbul.glb",
+      "kind": "fauna",
+      "usage": "runtime",
+      "bytes": 304600,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "8c838214f1b552dc100af3bd98efec2494390796cc2c67b7ee8acb71e4f809d2"
+    },
+    {
+      "id": "fauna.kingfisher",
+      "path": "/fauna/kingfisher.glb",
+      "kind": "fauna",
+      "usage": "runtime",
+      "bytes": 267760,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "2625a36c7ab2a0b2d17e245b11ac23cf2b26a67d9c7f5b0de2238a7226ca4085"
+    },
+    {
+      "id": "fauna.butterfly",
+      "path": "/fauna/butterfly.glb",
+      "kind": "fauna",
+      "usage": "runtime",
+      "bytes": 259484,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "5793c2c7235843770e22f2842999e715736e506cc300025055822e9a4635e557"
+    },
+    {
+      "id": "chunk.district_anfu_folio",
+      "path": "/city-packs/7e20639b8d11.pack",
+      "kind": "city-chunk",
+      "usage": "runtime",
+      "bytes": 2016912,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "7e20639b8d1162e52cbd5d850db3283708d0b74442f426a48c73e7b5b261cb26"
+    },
+    {
+      "id": "chunk.terrain_roads_folio",
+      "path": "/city-packs/6761d6225eea.pack",
+      "kind": "city-chunk",
+      "usage": "runtime",
+      "bytes": 926599,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "6761d6225eea288d3962eb7e2f1e4d87c29efdfa2583ec411f6025eb22ba7762"
+    },
+    {
+      "id": "chunk.district_cinema",
+      "path": "/city-packs/8e560e43b1e0.pack",
+      "kind": "city-chunk",
+      "usage": "runtime",
+      "bytes": 212195,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "8e560e43b1e06d9725c82435f40c412177e6b22ae52469789eec88f87c861e8c"
+    },
+    {
+      "id": "chunk.terrain_roads_other",
+      "path": "/city-tiles/6c716fbd9ad2.pack",
+      "kind": "city-chunk",
+      "usage": "runtime",
+      "bytes": 4324861,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "6c716fbd9ad2469ea9a41df0f31384d4090cd6a645a5ab836f4a28e5d03e24d4"
+    },
+    {
+      "id": "chunk.anfu_rest_cinema_east",
+      "path": "/city-tiles/anfu_rest_cinema_east.pack",
+      "kind": "city-chunk",
+      "usage": "runtime",
+      "bytes": 1083828,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "eff7614bc55057c1936e7aba0406a140d1f2c051f571a2a760b00d352d44b01e"
+    },
+    {
+      "id": "chunk.anfu_rest_home_core",
+      "path": "/city-tiles/anfu_rest_home_core.pack",
+      "kind": "city-chunk",
+      "usage": "runtime",
+      "bytes": 3315050,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "71bab2a9afe13702c804a3fd1b70c070d34aa2b022950b2aefdea8634888c87e"
+    },
+    {
+      "id": "chunk.anfu_rest_west_core",
+      "path": "/city-tiles/anfu_rest_west_core.pack",
+      "kind": "city-chunk",
+      "usage": "runtime",
+      "bytes": 1713370,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "c08986b8c342d0dada1c45408e902297bdfbeac31ec5f5dc29402c5af9fe2241"
+    },
+    {
+      "id": "chunk.anfu_rest_west_outer",
+      "path": "/city-tiles/anfu_rest_west_outer.pack",
+      "kind": "city-chunk",
+      "usage": "runtime",
+      "bytes": 605365,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "9721a24679043369a0179babe10c9b6fe36e8bde7e16a32f074a4b03b6f25e7d"
+    },
+    {
+      "id": "chunk.props13",
+      "path": "/city-packs/629d4b8186bb.pack",
+      "kind": "city-chunk",
+      "usage": "runtime",
+      "bytes": 124189,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "629d4b8186bb05214b5cf2df2f7d88cfab525b900d4872ae7ae8f69724526b0f"
+    },
+    {
+      "id": "chunk.district_donggu_studio",
+      "path": "/city-tiles/0fbba32c5d2c.pack",
+      "kind": "city-chunk",
+      "usage": "runtime",
+      "bytes": 644831,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "0fbba32c5d2cc2eb3080d8de654e8e75fd8444d8314f3505e8da980c9fadd869"
+    },
+    {
+      "id": "chunk.terrain_roads_studio",
+      "path": "/city-tiles/2a1a06f91f00.pack",
+      "kind": "city-chunk",
+      "usage": "runtime",
+      "bytes": 1149903,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "2a1a06f91f00e74f1aed4c2220bf9efa382d864182897baef355118cd6602562"
+    },
+    {
+      "id": "chunk.district_donggu_rest",
+      "path": "/city-tiles/13df38dd74cd.pack",
+      "kind": "city-chunk",
+      "usage": "runtime",
+      "bytes": 191328,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "13df38dd74cdd59f3a0c4bc9eea628e53595268a0583878d1ba6d37526fd2e76"
+    },
+    {
+      "id": "chunk.district_suiji",
+      "path": "/city-tiles/4db57c183161.pack",
+      "kind": "city-chunk",
+      "usage": "runtime",
+      "bytes": 1085505,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "4db57c18316186bc7f0b02b6a22e9e6ef778e1032e6045b1ba57465a083deea4"
+    },
+    {
+      "id": "chunk.lakeBase",
+      "path": "/city-packs/6882cb4003d6.pack",
+      "kind": "city-chunk",
+      "usage": "runtime",
+      "bytes": 2895475,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "6882cb4003d646cec62fbf1c8e98030e2e908c6d40d7b900b88dc70677a73247"
+    },
+    {
+      "id": "chunk.props14",
+      "path": "/city-packs/3eea61a0a048.pack",
+      "kind": "city-chunk",
+      "usage": "runtime",
+      "bytes": 146431,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "3eea61a0a048845dd16070f1f783dc57c23b2716c7e24757757497c7173d2b97"
+    },
+    {
+      "id": "resident.cast.npc.zhou_chi",
+      "path": "/donggu-cast/Vinyl.pack",
+      "kind": "resident-actor",
+      "usage": "runtime",
+      "bytes": 1145873,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "d77692afae7d5f6a1d411f33b622b85c96f100d2702b1d981af224e7bac50118"
+    },
+    {
+      "id": "resident.cast.npc.zhou_chi.play",
+      "path": "/donggu-cast/Vinyl-play.json",
+      "kind": "resident-actor",
+      "usage": "runtime",
+      "bytes": 16805,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "9da4bcb9133003a7a4e0ace48434f77a0d7e1ca1a93f9b5fbcb76e415b19658a"
+    },
+    {
+      "id": "resident.cast.npc.zhou_chi.job",
+      "path": "/donggu-cast/Vinyl-CueListen.ocv2.gz",
+      "kind": "resident-actor",
+      "usage": "runtime",
+      "bytes": 411522,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "f54f7b4dbd5e7672be1741bca4c5844dde08b586bee402555db4c5a45c8ddc46"
+    },
+    {
+      "id": "resident.cast.npc.pei_shuo",
+      "path": "/donggu-cast/Pei.pack",
+      "kind": "resident-actor",
+      "usage": "runtime",
+      "bytes": 1076737,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "db9c76eb03e7d270c284093ebd628a757d8f606c05fa692c1b05607cf1361bdb"
+    },
+    {
+      "id": "resident.cast.npc.pei_shuo.play",
+      "path": "/donggu-cast/Pei-play.json",
+      "kind": "resident-actor",
+      "usage": "runtime",
+      "bytes": 10773,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "b1ec9e1c0d0afe01ac42bbdee9b892ea9cedca903fb8f8a01608463ec142e019"
+    },
+    {
+      "id": "resident.cast.npc.pei_shuo.job",
+      "path": "/donggu-cast/Pei-SightStroke.ocv2.gz",
+      "kind": "resident-actor",
+      "usage": "runtime",
+      "bytes": 602042,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "8c9731c2e48096d018e462935ad9b6577dd147bd1be4d3e403689484569c271b"
+    },
+    {
+      "id": "resident.cast.npc.su_ji",
+      "path": "/donggu-cast/Paper.pack",
+      "kind": "resident-actor",
+      "usage": "runtime",
+      "bytes": 1098855,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "967e4d0e371bca8177404cc57264674b4f6f2caa6a3bd51ae9bbd97c08544bfa"
+    },
+    {
+      "id": "resident.cast.npc.su_ji.play",
+      "path": "/donggu-cast/Paper-play.json",
+      "kind": "resident-actor",
+      "usage": "runtime",
+      "bytes": 9704,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "5c6d8351c39a05988f1f342e243e45658e2ca3bc7862074a11b67577b0d5abf5"
+    },
+    {
+      "id": "resident.cast.npc.su_ji.job",
+      "path": "/donggu-cast/Paper-FindLight.ocv2.gz",
+      "kind": "resident-actor",
+      "usage": "runtime",
+      "bytes": 531631,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "721d260fdb6ce32a348bd223f1c179cd8b57470f0f004921792cd1886f63c013"
+    },
+    {
+      "id": "resident.cast.npc.ke_he",
+      "path": "/donggu-cast/Ke.pack",
+      "kind": "resident-actor",
+      "usage": "runtime",
+      "bytes": 720695,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "bb0550b65598cbe9df4a60c0afe16ffbb279d15f390d2ae8f8f9ba0d0eecf8d7"
+    },
+    {
+      "id": "resident.cast.npc.ke_he.play",
+      "path": "/donggu-cast/Ke-play.json",
+      "kind": "resident-actor",
+      "usage": "runtime",
+      "bytes": 7131,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "ea35b9764423aff2bf6a21254be74ea3f31751efdcd5c3e58536f09568ff2be2"
+    },
+    {
+      "id": "resident.cast.npc.ke_he.job",
+      "path": "/donggu-cast/Ke-CheckGlare.ocv2.gz",
+      "kind": "resident-actor",
+      "usage": "runtime",
+      "bytes": 626597,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "814315785ac145ef1cac1ad0177a97ba9eb0f1adc0c927f037806ca79c28510b"
+    },
+    {
+      "id": "resident.cast.npc.yu_huang",
+      "path": "/donggu-cast/Yu.pack",
+      "kind": "resident-actor",
+      "usage": "runtime",
+      "bytes": 741825,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "15cbaaa3da3efd06421b13bd5d41ae244d5afacf946da63830c070e0cc901987"
+    },
+    {
+      "id": "resident.cast.npc.yu_huang.play",
+      "path": "/donggu-cast/Yu-play.json",
+      "kind": "resident-actor",
+      "usage": "runtime",
+      "bytes": 7327,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "18803155f79802e9d54b9c6f3a1161f3ebf15d4ddb8e39414bbb5c58366d7750"
+    },
+    {
+      "id": "resident.cast.npc.yu_huang.job",
+      "path": "/donggu-cast/Yu-SightLight.ocv2.gz",
+      "kind": "resident-actor",
+      "usage": "runtime",
+      "bytes": 651985,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "a72fd5495831c474807099e97c97ac2dbf732df91e7cc999656d07ad7045480a"
+    },
+    {
+      "id": "resident.cast.npc.mi_ke",
+      "path": "/donggu-cast/Mi.pack",
+      "kind": "resident-actor",
+      "usage": "runtime",
+      "bytes": 723040,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "eab2134bc0fd460e0628878fb3979d33b2fb18228fa18d039bfe8abbfb776b53"
+    },
+    {
+      "id": "resident.cast.npc.mi_ke.play",
+      "path": "/donggu-cast/Mi-play.json",
+      "kind": "resident-actor",
+      "usage": "runtime",
+      "bytes": 7330,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "a332a317c661110a9c0a8e9b39ee0dff12911fa5bae3e4fe2c12cb898d23becd"
+    },
+    {
+      "id": "resident.cast.npc.mi_ke.job",
+      "path": "/donggu-cast/Mi-MarkCounts.ocv2.gz",
+      "kind": "resident-actor",
+      "usage": "runtime",
+      "bytes": 1103379,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "cb1af77b83c868269a4bb679ddc8e649a6732aae684963b7e1fc09d942e8c8a8"
+    },
+    {
+      "id": "resident.npc.shen",
+      "path": "/city-packs/ac2f8d2bc1e5.pack",
+      "kind": "resident-actor",
+      "usage": "runtime",
+      "bytes": 53390,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "ac2f8d2bc1e57b51586ba267c74c7de4acf4c981f9574d012fa89eb365cc5e10"
+    },
+    {
+      "id": "resident.npc.zhi",
+      "path": "/city-packs/31999a0b707c.pack",
+      "kind": "resident-actor",
+      "usage": "runtime",
+      "bytes": 57910,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "31999a0b707c4ece87c7c8c1a48df6bcde7e861527701f5b0c0d8b0804cb4e39"
+    },
+    {
+      "id": "resident.npc.lu_bo",
+      "path": "/city-packs/4450fb1ddf8c.pack",
+      "kind": "resident-actor",
+      "usage": "runtime",
+      "bytes": 82957,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "4450fb1ddf8ce58d451e96550ca485d0dfcb5cb57c6637a4bc1ecd7d5f8c9979"
+    },
+    {
+      "id": "catalog.collection/alarm",
+      "path": "/city-packs/4df07ff9ed12.pack",
+      "kind": "catalog-asset",
+      "usage": "runtime",
+      "bytes": 25733,
+      "readOnly": true,
+      "reusedAcrossContentBuilds": true,
+      "sha256": "4df07ff9ed1294ecd7e9ed8248bce44beaa05361e812be8da7da5996fba69477"
+    }
+  ],
+  "world": {
+    "walkFollow": true,
+    "streetWalk": {
+      "distance": 8.05,
+      "riding": 9.45,
+      "walkSpeed": 1.75,
+      "pitchBySite": {
+        "site.donggu.oside": 17,
+        "site.donggu.tilt": 6.6,
+        "site.donggu.ray": 8.9,
+        "site.donggu.studio": 41,
+        "site.donggu.melt": 8.2,
+        "site.donggu.eight": 7.4,
+        "site.donggu.river": 5.9,
+        "site.donggu.suiji": 6.4
+      },
+      "vistas": [
+        {
+          "x": 393.85,
+          "z": 69.65,
+          "inner": 3.8,
+          "outer": 10.1,
+          "distance": 9.55
+        },
+        {
+          "x": 397.2,
+          "z": -23.6,
+          "inner": 1.65,
+          "outer": 5.6,
+          "distance": 5.25,
+          "from": "site.donggu.studio"
+        },
+        {
+          "x": 400.1,
+          "z": -27.1,
+          "inner": 3.25,
+          "outer": 5.95,
+          "distance": 4.7,
+          "pitch": 31,
+          "from": "site.donggu.studio"
+        },
+        {
+          "x": 394.8,
+          "z": 42.35,
+          "inner": 3.1,
+          "outer": 6.55,
+          "distance": 8.05,
+          "pitch": 41,
+          "from": "site.donggu.eight"
+        },
+        {
+          "x": 404.12,
+          "z": -31.95,
+          "inner": 1.12,
+          "outer": 4.85,
+          "distance": 5.55,
+          "pitch": 9.6,
+          "from": "site.donggu.studio"
+        }
+      ],
+      "lanes": [
+        {
+          "x": 375.42,
+          "z": -38.78,
+          "y": 1.05,
+          "axis": "z",
+          "half": 1.66,
+          "passage": {
+            "site": "site.donggu.oside",
+            "box": "col.oside.rear_cabinet"
+          }
+        },
+        {
+          "x": 368.28,
+          "z": -35.42,
+          "y": 1.05,
+          "axis": "x",
+          "half": 2.52
+        }
+      ]
+    },
+    "time": "day",
+    "weather": "rain",
+    "clockMinutes": 630,
+    "light": 1,
+    "yaw": 0,
+    "pitch": 12,
+    "fov": 0,
+    "illustration": {
+      "version": 1,
+      "ink": 0.84,
+      "planes": 0.78,
+      "air": 0.66,
+      "warmth": 0.48
+    }
+  },
+  "cityChunks": [
+    {
+      "id": "district_anfu_folio",
+      "faceId": "F1",
+      "label": "安福折页核心街区",
+      "packFile": "7e20639b8d11.pack",
+      "bytes": 2016912,
+      "decodedBytes": 40362280,
+      "centerX": 29.6,
+      "centerZ": -43.6,
+      "loadRadius": 125,
+      "unloadRadius": 175,
+      "role": "architecture"
+    },
+    {
+      "id": "terrain_roads_folio",
+      "faceId": "F1",
+      "label": "安福折页路网地形",
+      "packFile": "6761d6225eea.pack",
+      "bytes": 926599,
+      "decodedBytes": 6100336,
+      "centerX": 29.6,
+      "centerZ": -43.6,
+      "loadRadius": 145,
+      "unloadRadius": 195,
+      "role": "terrain"
+    },
+    {
+      "id": "district_cinema",
+      "faceId": "F1",
+      "label": "PRINT 07 露天放映场",
+      "packFile": "8e560e43b1e0.pack",
+      "bytes": 212195,
+      "decodedBytes": 3490552,
+      "centerX": 78,
+      "centerZ": 42,
+      "loadRadius": 96,
+      "unloadRadius": 150,
+      "role": "architecture"
+    },
+    {
+      "id": "terrain_roads_other",
+      "faceId": "F1",
+      "label": "安福南段与滨水路网地形",
+      "packFile": "6c716fbd9ad2.pack",
+      "url": "/city-tiles/6c716fbd9ad2.pack",
+      "bytes": 4324861,
+      "decodedBytes": 24592576,
+      "centerX": 78,
+      "centerZ": 42,
+      "loadRadius": 76,
+      "unloadRadius": 120,
+      "role": "terrain",
+      "supportBounds": {
+        "minX": 267,
+        "maxX": 451,
+        "minZ": 21,
+        "maxZ": 135
+      }
+    },
+    {
+      "id": "anfu_rest_cinema_east",
+      "faceId": "F1",
+      "label": "安福东段与放映场街区",
+      "packFile": "anfu_rest_cinema_east.pack",
+      "url": "/city-tiles/anfu_rest_cinema_east.pack",
+      "bytes": 1083828,
+      "decodedBytes": 15778844,
+      "centerX": 78,
+      "centerZ": 42,
+      "loadRadius": 72,
+      "unloadRadius": 112,
+      "role": "architecture"
+    },
+    {
+      "id": "anfu_rest_home_core",
+      "faceId": "F1",
+      "label": "安福宅邸与中段老街",
+      "packFile": "anfu_rest_home_core.pack",
+      "url": "/city-tiles/anfu_rest_home_core.pack",
+      "bytes": 3315050,
+      "decodedBytes": 32724296,
+      "centerX": -5.5,
+      "centerZ": 1.5,
+      "loadRadius": 48,
+      "unloadRadius": 82,
+      "role": "architecture"
+    },
+    {
+      "id": "anfu_rest_west_core",
+      "faceId": "F1",
+      "label": "安福西段主街区",
+      "packFile": "anfu_rest_west_core.pack",
+      "url": "/city-tiles/anfu_rest_west_core.pack",
+      "bytes": 1713370,
+      "decodedBytes": 33474644,
+      "centerX": -65.7,
+      "centerZ": 0.7,
+      "loadRadius": 56,
+      "unloadRadius": 92,
+      "role": "architecture"
+    },
+    {
+      "id": "anfu_rest_west_outer",
+      "faceId": "F1",
+      "label": "安福西缘与南延街角",
+      "packFile": "anfu_rest_west_outer.pack",
+      "url": "/city-tiles/anfu_rest_west_outer.pack",
+      "bytes": 605365,
+      "decodedBytes": 7753316,
+      "centerX": -72,
+      "centerZ": 20,
+      "loadRadius": 62,
+      "unloadRadius": 102,
+      "role": "architecture"
+    },
+    {
+      "id": "props13",
+      "faceId": "F1",
+      "label": "街角日常器物 13",
+      "packFile": "629d4b8186bb.pack",
+      "bytes": 124189,
+      "decodedBytes": 1822528,
+      "centerX": 58.6,
+      "centerZ": -17.3,
+      "loadRadius": 72,
+      "unloadRadius": 115,
+      "role": "props"
+    },
+    {
+      "id": "district_donggu_studio",
+      "faceId": "F2",
+      "label": "Kuro 工作室与连廊区（DG36-r3 洁净版）",
+      "packFile": "0fbba32c5d2c.pack",
+      "url": "/city-tiles/0fbba32c5d2c.pack",
+      "bytes": 644831,
+      "decodedBytes": 5779816,
+      "centerX": 395,
+      "centerZ": -25,
+      "loadRadius": 155,
+      "unloadRadius": 210,
+      "role": "architecture"
+    },
+    {
+      "id": "terrain_roads_studio",
+      "faceId": "F2",
+      "label": "东谷潮流街路网地形（植物 r4 终稿）",
+      "packFile": "2a1a06f91f00.pack",
+      "url": "/city-tiles/2a1a06f91f00.pack",
+      "bytes": 1149903,
+      "decodedBytes": 5269812,
+      "centerX": 400,
+      "centerZ": -35,
+      "loadRadius": 175,
+      "unloadRadius": 235,
+      "role": "terrain"
+    },
+    {
+      "id": "district_donggu_rest",
+      "faceId": "F2",
+      "label": "东谷水岸与南段街区（植物 r4 终稿）",
+      "packFile": "13df38dd74cd.pack",
+      "url": "/city-tiles/13df38dd74cd.pack",
+      "bytes": 191328,
+      "decodedBytes": 2209912,
+      "centerX": 340,
+      "centerZ": 92,
+      "loadRadius": 130,
+      "unloadRadius": 185,
+      "role": "architecture"
+    },
+    {
+      "id": "district_suiji",
+      "faceId": "F2",
+      "label": "透支咖啡滨水角",
+      "packFile": "4db57c183161.pack",
+      "url": "/city-tiles/4db57c183161.pack",
+      "bytes": 1085505,
+      "decodedBytes": 7035852,
+      "centerX": 340,
+      "centerZ": 92,
+      "loadRadius": 115,
+      "unloadRadius": 165,
+      "role": "architecture"
+    },
+    {
+      "id": "lakeBase",
+      "faceId": "F6",
+      "label": "东湖水谷与四尊摩艾",
+      "packFile": "6882cb4003d6.pack",
+      "bytes": 2895475,
+      "decodedBytes": 21915532,
+      "centerX": 35,
+      "centerZ": 400,
+      "loadRadius": 170,
+      "unloadRadius": 235,
+      "role": "terrain"
+    },
+    {
+      "id": "props14",
+      "faceId": "F6",
+      "label": "东湖渔埠器物 14",
+      "packFile": "3eea61a0a048.pack",
+      "bytes": 146431,
+      "decodedBytes": 2262884,
+      "centerX": 36.9,
+      "centerZ": 349.5,
+      "loadRadius": 95,
+      "unloadRadius": 140,
+      "role": "props"
+    }
+  ],
+  "transitRoutes": [
+    {
+      "id": "BUS_LOOP_36_07",
+      "label": "36 路环线电巴",
+      "cycleMinutes": 5.49,
+      "stops": [
+        {
+          "stopId": "BUS_01",
+          "label": "01 安福老街站",
+          "faceId": "F1",
+          "x": 47,
+          "z": 26,
+          "dwellMinutes": 0.35
+        },
+        {
+          "stopId": "BUS_03",
+          "label": "03 东谷·键盘广场站",
+          "faceId": "F2",
+          "x": 407,
+          "z": 14,
+          "dwellMinutes": 0.35
+        },
+        {
+          "stopId": "BUS_04",
+          "label": "04 南埠·印厂湖埠站",
+          "faceId": "F3",
+          "x": 833,
+          "z": 11,
+          "dwellMinutes": 0.35
+        },
+        {
+          "stopId": "BUS_02",
+          "label": "02 西坡湾·折凳社区站",
+          "faceId": "F4",
+          "x": -369,
+          "z": 13,
+          "dwellMinutes": 0.35
+        }
+      ]
+    }
+  ],
+  "faunaHabitats": [
+    {
+      "id": "fauna.bulbul.studio_garden",
+      "species": "bulbul",
+      "siteId": "site.donggu.studio",
+      "count": 2,
+      "label": "工作室门前 · 树池与两棵梧桐",
+      "perches": [
+        {
+          "x": 400.32,
+          "y": 0.001,
+          "z": -32.7,
+          "yaw": 2.68
+        },
+        {
+          "x": 393.0536,
+          "y": 2.8955,
+          "z": -37.42,
+          "yaw": 4.23359
+        },
+        {
+          "x": 395.05,
+          "y": 0.4,
+          "z": -37.46,
+          "yaw": -0.71
+        },
+        {
+          "x": 393.0816,
+          "y": 2.23991,
+          "z": -43.9784,
+          "yaw": 2.59559
+        }
+      ]
+    },
+    {
+      "id": "fauna.bulbul.melt_avenue",
+      "species": "bulbul",
+      "siteId": "site.donggu.melt",
+      "count": 1,
+      "label": "中街 · 两棵树下的空隙",
+      "perches": [
+        {
+          "x": 391.954,
+          "y": 1.59005,
+          "z": -14.2516,
+          "yaw": 1.323
+        },
+        {
+          "x": 396.5156,
+          "y": 2.17038,
+          "z": -13.585,
+          "yaw": 1.889
+        }
+      ]
+    },
+    {
+      "id": "fauna.bulbul.river_promenade",
+      "species": "bulbul",
+      "siteId": "site.donggu.river",
+      "count": 1,
+      "label": "南岸目镜 · 木凳和临水扶手",
+      "perches": [
+        {
+          "x": 410.89,
+          "y": 0.313,
+          "z": 76.35,
+          "yaw": 2.63
+        },
+        {
+          "x": 406.4,
+          "y": 0.917,
+          "z": 74.444,
+          "yaw": -0.84
+        }
+      ]
+    },
+    {
+      "id": "fauna.kingfisher.suiji_waterfront",
+      "species": "kingfisher",
+      "siteId": "site.donggu.river",
+      "count": 1,
+      "label": "水谷来客 · 主桥西栏翠鸟",
+      "perches": [
+        {
+          "x": 390.977,
+          "y": 1.0295,
+          "z": 67.29,
+          "yaw": -2.88
+        },
+        {
+          "x": 389.25,
+          "y": 0.917,
+          "z": 72.86105,
+          "yaw": 1.07
+        }
+      ]
+    },
+    {
+      "id": "fauna.butterfly.studio_loggia",
+      "species": "butterfly",
+      "siteId": "site.donggu.studio",
+      "count": 1,
+      "label": "工作室三层西露台 · 青带凤蝶",
+      "perches": [
+        {
+          "x": 395.1023,
+          "y": 8.1804,
+          "z": -46.3278,
+          "yaw": 3.141592653589793
+        },
+        {
+          "x": 395.3416,
+          "y": 8.0094,
+          "z": -46.2149,
+          "yaw": -1.51
+        }
+      ]
+    }
+  ],
+  "sites": [
+    {
+      "id": "site.donggu.oside",
+      "faceId": "F2",
+      "districtId": "district.donggu_north",
+      "districtName": "F2 金标街",
+      "name": "黑胶税",
+      "brand": "WAX TAX",
+      "category": "独立黑胶唱片店",
+      "center": {
+        "x": 365,
+        "y": 0,
+        "z": -46
+      },
+      "width": 11.8,
+      "depth": 8.9,
+      "height": 3.4,
+      "spawn": {
+        "x": 365,
+        "y": 0.01,
+        "z": -43.8
+      },
+      "initialCamera": {
+        "eye": {
+          "x": 367,
+          "y": 2.65,
+          "z": -55
+        },
+        "target": {
+          "x": 365,
+          "y": 1.55,
+          "z": -44.4
+        }
+      },
+      "viewpoints": [
+        {
+          "id": "vp.oside.goods",
+          "label": "唱片店送货口",
+          "spawn": {
+            "x": 362.51,
+            "y": 0.001,
+            "z": -35.63
+          },
+          "initialCamera": {
+            "eye": {
+              "x": 361.75,
+              "y": 1.69,
+              "z": -31.45
+            },
+            "target": {
+              "x": 362.51,
+              "y": 1.06,
+              "z": -35.63
+            }
+          }
+        },
+        {
+          "id": "vp.oside.street",
+          "label": "唱片店临街",
+          "spawn": {
+            "x": 370.45,
+            "y": 0.01,
+            "z": -48.15
+          },
+          "initialCamera": {
+            "eye": {
+              "x": 369.41,
+              "y": 1.16,
+              "z": -56.94
+            },
+            "target": {
+              "x": 370.45,
+              "y": 1.12,
+              "z": -48.15
+            }
+          }
+        }
+      ],
+      "photoViews": [
+        {
+          "label": "一面唱片墙",
+          "foot": {
+            "x": 365,
+            "y": 0.01,
+            "z": -43.8
+          },
+          "bearing": 131,
+          "tilt": 2.5,
+          "zoom": 1,
+          "hint": "唱片店里靠橱窗"
+        }
+      ],
+      "accentColor": "#ff6d2b",
+      "wallColor": "#ece9e1",
+      "floorColor": "#c9c7bf",
+      "openHours": {
+        "openHour": 10,
+        "closeHour": 22
+      },
+      "cityChunkIds": [
+        "terrain_roads_studio",
+        "district_donggu_studio"
+      ],
+      "hideSyntheticGeometry": true,
+      "colliders": [
+        {
+          "id": "col.oside.counter",
+          "label": "黑胶税试听柜台",
+          "minX": 363.15,
+          "maxX": 366.85,
+          "minY": -0.03,
+          "maxY": 1.22,
+          "minZ": -38.935,
+          "maxZ": -37.765
+        },
+        {
+          "id": "col.oside.rear_cabinet",
+          "label": "后巷黑柜",
+          "minX": 373.2,
+          "maxX": 374.95,
+          "minY": 0,
+          "maxY": 2.35,
+          "minZ": -39.76,
+          "maxZ": -37.8
+        }
+      ]
+    },
+    {
+      "id": "site.donggu.tilt",
+      "viewpoints": [
+        {
+          "id": "vp.tilt.windows",
+          "label": "两扇橱窗",
+          "spawn": {
+            "x": 386.55,
+            "y": 0.01,
+            "z": -58.88
+          },
+          "initialCamera": {
+            "eye": {
+              "x": 389.31,
+              "y": 1.85,
+              "z": -54.43
+            },
+            "target": {
+              "x": 386.55,
+              "y": 1.06,
+              "z": -58.88
+            }
+          }
+        }
+      ],
+      "faceId": "F2",
+      "districtId": "district.donggu_north",
+      "districtName": "F2 金标街",
+      "name": "非卖品",
+      "brand": "NOT FOR SALE",
+      "category": "设计师选物与灯牌街口",
+      "center": {
+        "x": 384.5,
+        "y": 0,
+        "z": -64
+      },
+      "width": 12.4,
+      "depth": 8.8,
+      "height": 3.8,
+      "spawn": {
+        "x": 384.5,
+        "y": 0.01,
+        "z": -59.6
+      },
+      "initialCamera": {
+        "eye": {
+          "x": 388.36,
+          "y": 2.62,
+          "z": -49.4
+        },
+        "target": {
+          "x": 384.5,
+          "y": 1.11,
+          "z": -59.6
+        }
+      },
+      "accentColor": "#d9483b",
+      "wallColor": "#efd9bc",
+      "floorColor": "#d7cfc4",
+      "openHours": {
+        "openHour": 10,
+        "closeHour": 22
+      },
+      "cityChunkIds": [
+        "terrain_roads_studio",
+        "district_donggu_studio"
+      ],
+      "hideSyntheticGeometry": true,
+      "colliders": []
+    },
+    {
+      "id": "site.donggu.ray",
+      "faceId": "F2",
+      "districtId": "district.donggu_north",
+      "districtName": "F2 金标街",
+      "name": "白眼",
+      "brand": "SIDE EYE",
+      "category": "光学眼镜工坊",
+      "center": {
+        "x": 422.5,
+        "y": 0,
+        "z": -48
+      },
+      "width": 8.2,
+      "depth": 7.7,
+      "height": 3.4,
+      "spawn": {
+        "x": 422.5,
+        "y": 0.01,
+        "z": -46.2
+      },
+      "initialCamera": {
+        "eye": {
+          "x": 419.22,
+          "y": 2.64,
+          "z": -56.7
+        },
+        "target": {
+          "x": 422.5,
+          "y": 1.11,
+          "z": -46.2
+        }
+      },
+      "accentColor": "#2d7ff9",
+      "wallColor": "#f1efe9",
+      "floorColor": "#cfcdc6",
+      "openHours": {
+        "openHour": 10,
+        "closeHour": 21.5
+      },
+      "cityChunkIds": [
+        "terrain_roads_studio",
+        "district_donggu_studio"
+      ],
+      "hideSyntheticGeometry": true,
+      "colliders": [
+        {
+          "id": "col.ray.counter",
+          "label": "白眼镜片台",
+          "minX": 420.6,
+          "maxX": 424.4,
+          "minY": -0.03,
+          "maxY": 1.15,
+          "minZ": -42.43,
+          "maxZ": -41.51
+        }
+      ]
+    },
+    {
+      "id": "site.anfu.folio",
+      "faceId": "F1",
+      "districtId": "district.anfu_street",
+      "districtName": "F1 安福老街",
+      "name": "折页书店",
+      "brand": "FOLIO",
+      "category": "独立书店（第三处配置地点）",
+      "center": {
+        "x": 30.2,
+        "y": 0,
+        "z": -39.6
+      },
+      "width": 11.2,
+      "depth": 9.2,
+      "height": 3.6,
+      "spawn": {
+        "x": 29.6,
+        "y": 0.01,
+        "z": -43.6
+      },
+      "accentColor": "#e85a2a",
+      "wallColor": "#f3efe6",
+      "floorColor": "#d2cdc2",
+      "openHours": {
+        "openHour": 9,
+        "closeHour": 21
+      },
+      "cityChunkIds": [
+        "district_anfu_folio",
+        "terrain_roads_folio"
+      ],
+      "hideSyntheticGeometry": true,
+      "colliders": [
+        {
+          "id": "col.folio.counter",
+          "label": "FOLIO 书店柜台",
+          "minX": 30.8,
+          "maxX": 33.4,
+          "minY": -0.03,
+          "maxY": 1.05,
+          "minZ": -37.1,
+          "maxZ": -36
+        }
+      ]
+    },
+    {
+      "id": "site.donggu.studio",
+      "faceId": "F2",
+      "districtId": "district.donggu_plaza",
+      "districtName": "F2 东谷中心",
+      "name": "Kuro 工作室",
+      "brand": "Kuro Studio",
+      "category": "四层创意协作工作室",
+      "center": {
+        "x": 405,
+        "y": 0,
+        "z": -36
+      },
+      "width": 20,
+      "depth": 11,
+      "height": 13,
+      "spawn": {
+        "x": 404.12,
+        "y": 0.001,
+        "z": -31.95
+      },
+      "accentColor": "#1f8a70",
+      "wallColor": "#f4f2ec",
+      "floorColor": "#d7d5ce",
+      "openHours": {
+        "openHour": 8,
+        "closeHour": 23
+      },
+      "cityChunkIds": [
+        "terrain_roads_studio",
+        "district_donggu_studio"
+      ],
+      "visualBaselineRef": "outputs/donggu-glass-1227/source/data/arc.glb",
+      "hideSyntheticGeometry": true,
+      "floorLevel": 1,
+      "photoViews": [
+        {
+          "label": "绕着红线往上",
+          "foot": {
+            "x": 393.975,
+            "y": 0.001,
+            "z": -20.904
+          },
+          "bearing": 24,
+          "tilt": 47,
+          "zoom": 1,
+          "hint": "弧梯起步处"
+        },
+        {
+          "label": "蓝筒屋顶",
+          "foot": {
+            "x": 397.555,
+            "y": 4.2,
+            "z": -29.78
+          },
+          "bearing": 291,
+          "tilt": 6,
+          "zoom": 1.2,
+          "hint": "弧梯转角的玻璃边"
+        },
+        {
+          "label": "桥在屋顶之上",
+          "foot": {
+            "x": 402.95,
+            "y": 12.88,
+            "z": -49.471
+          },
+          "bearing": 1.5,
+          "tilt": 10,
+          "zoom": 1,
+          "hint": "沿红色扶手上到屋顶"
+        },
+        {
+          "label": "风穿过白塔",
+          "foot": {
+            "x": 408.23,
+            "y": 12.88,
+            "z": -42.32
+          },
+          "bearing": 327,
+          "tilt": 10.5,
+          "zoom": 1,
+          "hint": "屋顶东边的花箱旁"
+        }
+      ],
+      "colliders": [
+        {
+          "id": "col.studio.desk_island",
+          "label": "一层协作长桌（实测边界）",
+          "minX": 407.67,
+          "maxX": 411.45,
+          "minY": 0,
+          "maxY": 0.82,
+          "minZ": -33.57,
+          "maxZ": -32.11
+        }
+      ]
+    },
+    {
+      "id": "site.donggu.melt",
+      "faceId": "F2",
+      "districtId": "district.donggu_plaza",
+      "districtName": "F2 中环高架",
+      "name": "摇钱牛",
+      "brand": "CASH COW",
+      "category": "街角现挤软冰与步行广场",
+      "center": {
+        "x": 396,
+        "y": 0,
+        "z": -8
+      },
+      "width": 14,
+      "depth": 12,
+      "height": 4,
+      "spawn": {
+        "x": 391.7,
+        "y": 0.01,
+        "z": -4.24
+      },
+      "initialCamera": {
+        "eye": {
+          "x": 386.5221,
+          "y": 2.416,
+          "z": -6.0944
+        },
+        "target": {
+          "x": 391.7,
+          "y": 1.056,
+          "z": -4.24
+        }
+      },
+      "accentColor": "#ff8565",
+      "wallColor": "#f5ede4",
+      "floorColor": "#d7d1c6",
+      "openHours": {
+        "openHour": 9,
+        "closeHour": 22.5
+      },
+      "cityChunkIds": [
+        "terrain_roads_studio",
+        "district_donggu_studio"
+      ],
+      "hideSyntheticGeometry": true,
+      "colliders": []
+    },
+    {
+      "id": "site.donggu.river",
+      "faceId": "F2",
+      "districtId": "district.donggu_waterfront",
+      "districtName": "F2 九号码头",
+      "name": "九号码头",
+      "brand": "PIER 9",
+      "category": "磕街滑板坡 · 黑证暗房 · 浮标会露台",
+      "center": {
+        "x": 395,
+        "y": 0,
+        "z": 76
+      },
+      "width": 58,
+      "depth": 44,
+      "height": 8.5,
+      "spawn": {
+        "x": 394.5,
+        "y": 0.01,
+        "z": 58.5
+      },
+      "initialCamera": {
+        "eye": {
+          "x": 391.94,
+          "y": 2.55,
+          "z": 47.92
+        },
+        "target": {
+          "x": 394.5,
+          "y": 1.11,
+          "z": 58.5
+        }
+      },
+      "viewpoints": [
+        {
+          "id": "vp.donggu.river_rail",
+          "label": "蓝桥 · 靠栏看水",
+          "spawn": {
+            "x": 394.72,
+            "y": 0,
+            "z": 69.66
+          },
+          "initialCamera": {
+            "eye": {
+              "x": 389.5,
+              "y": 2.64,
+              "z": 66.8
+            },
+            "target": {
+              "x": 394.72,
+              "y": 1.08,
+              "z": 69.66
+            }
+          }
+        },
+        {
+          "id": "vp.donggu.river_lookback",
+          "label": "南岸 · 回望",
+          "spawn": {
+            "x": 399.05,
+            "y": 0.24,
+            "z": 83.315
+          },
+          "initialCamera": {
+            "eye": {
+              "x": 403.05,
+              "y": 2.37,
+              "z": 93.5
+            },
+            "target": {
+              "x": 399.05,
+              "y": 1.29,
+              "z": 83.315
+            }
+          }
+        }
+      ],
+      "accentColor": "#2563eb",
+      "wallColor": "#ebe7de",
+      "floorColor": "#cfc9be",
+      "openHours": {
+        "openHour": 8,
+        "closeHour": 23.5
+      },
+      "cityChunkIds": [
+        "terrain_roads_other",
+        "terrain_roads_studio",
+        "district_donggu_rest"
+      ],
+      "hideSyntheticGeometry": true,
+      "colliders": []
+    },
+    {
+      "id": "site.anfu.cinema",
+      "faceId": "F1",
+      "districtId": "district.anfu_street",
+      "districtName": "F1 安福老街",
+      "name": "露天放映场",
+      "brand": "PRINT 07",
+      "category": "街边放映场",
+      "center": {
+        "x": 78,
+        "y": 0,
+        "z": 42
+      },
+      "width": 12,
+      "depth": 10,
+      "height": 3.8,
+      "spawn": {
+        "x": 68.5,
+        "y": 0.01,
+        "z": 32
+      },
+      "accentColor": "#f07c2e",
+      "wallColor": "#ebe7de",
+      "floorColor": "#c6c5be",
+      "openHours": {
+        "openHour": 18,
+        "closeHour": 23.5
+      },
+      "cityChunkIds": [
+        "district_cinema",
+        "terrain_roads_other",
+        "anfu_rest_cinema_east"
+      ],
+      "colliders": []
+    },
+    {
+      "id": "site.donggu.suiji",
+      "faceId": "F2",
+      "districtId": "district.donggu_waterfront",
+      "districtName": "F2 银港路",
+      "name": "透支",
+      "brand": "OVERDRAFT",
+      "category": "滨水咖啡馆",
+      "center": {
+        "x": 340,
+        "y": 0,
+        "z": 92
+      },
+      "width": 11,
+      "depth": 9,
+      "height": 3.6,
+      "spawn": {
+        "x": 335.5,
+        "y": 0.01,
+        "z": 85
+      },
+      "initialCamera": {
+        "eye": {
+          "x": 328.2,
+          "y": 2.57,
+          "z": 77.3
+        },
+        "target": {
+          "x": 335.5,
+          "y": 1.11,
+          "z": 85
+        }
+      },
+      "accentColor": "#3f7f6d",
+      "wallColor": "#f1eee7",
+      "floorColor": "#cfc9be",
+      "openHours": {
+        "openHour": 8,
+        "closeHour": 20
+      },
+      "cityChunkIds": [
+        "district_suiji",
+        "district_donggu_rest",
+        "terrain_roads_other"
+      ],
+      "colliders": []
+    },
+    {
+      "id": "site.nanbu.craft",
+      "faceId": "F3",
+      "districtId": "district.nanbu_canal",
+      "districtName": "F3 南埠工坊",
+      "name": "沿水手作工坊",
+      "brand": "NANBU",
+      "category": "TE 轻工业沿水长街",
+      "center": {
+        "x": 847,
+        "y": 0,
+        "z": -12
+      },
+      "width": 12,
+      "depth": 9,
+      "height": 3.6,
+      "spawn": {
+        "x": 847,
+        "y": 0.01,
+        "z": -4
+      },
+      "accentColor": "#d96c3b",
+      "wallColor": "#ece9e3",
+      "floorColor": "#c7cbc8",
+      "openHours": {
+        "openHour": 9,
+        "closeHour": 19
+      },
+      "cityChunkIds": [],
+      "colliders": []
+    },
+    {
+      "id": "site.xipo.alley",
+      "faceId": "F4",
+      "districtId": "district.xipo_bay",
+      "districtName": "F4 西坡湾慢社区",
+      "name": "院墙露台巷口",
+      "brand": "XIPO",
+      "category": "两层屋顶慢社区",
+      "center": {
+        "x": -396,
+        "y": 0,
+        "z": 36
+      },
+      "width": 11,
+      "depth": 9,
+      "height": 3.4,
+      "spawn": {
+        "x": -396,
+        "y": 0.01,
+        "z": 28
+      },
+      "accentColor": "#5b8291",
+      "wallColor": "#f2ece2",
+      "floorColor": "#d2c9bc",
+      "openHours": {
+        "openHour": 7,
+        "closeHour": 22
+      },
+      "cityChunkIds": [],
+      "colliders": []
+    },
+    {
+      "id": "site.shanji.tea",
+      "faceId": "F5",
+      "districtId": "district.shanji_ridge",
+      "districtName": "F5 山脊茶村",
+      "name": "古寺晒布茶坡",
+      "brand": "SHANJI",
+      "category": "无车山径茶村",
+      "center": {
+        "x": 13,
+        "y": 0,
+        "z": -378
+      },
+      "width": 12,
+      "depth": 9,
+      "height": 3.5,
+      "spawn": {
+        "x": 13,
+        "y": 0.01,
+        "z": -395.5
+      },
+      "accentColor": "#5e8c61",
+      "wallColor": "#eceae1",
+      "floorColor": "#c8d1c2",
+      "openHours": {
+        "openHour": 7,
+        "closeHour": 18.5
+      },
+      "cityChunkIds": [],
+      "colliders": []
+    },
+    {
+      "id": "site.donghu.pier",
+      "faceId": "F6",
+      "districtId": "district.donghu_lake",
+      "districtName": "F6 东湖渔埠",
+      "name": "早市码头与摩艾湾",
+      "brand": "DONGHU",
+      "category": "东湖开阔水谷",
+      "center": {
+        "x": 35,
+        "y": 0,
+        "z": 390
+      },
+      "width": 14,
+      "depth": 10,
+      "height": 3.6,
+      "spawn": {
+        "x": 35,
+        "y": 0.01,
+        "z": 384.5
+      },
+      "accentColor": "#2d7fb8",
+      "wallColor": "#ebf0f2",
+      "floorColor": "#c2cfd6",
+      "openHours": {
+        "openHour": 6,
+        "closeHour": 18
+      },
+      "cityChunkIds": [
+        "lakeBase",
+        "props14"
+      ],
+      "colliders": []
+    },
+    {
+      "id": "site.donggu.eight",
+      "faceId": "F2",
+      "districtId": "district.donggu_plaza",
+      "districtName": "F2 中环高架",
+      "brand": "RING 8",
+      "name": "八号擂台",
+      "category": "露天排练场",
+      "center": {
+        "x": 400,
+        "y": 0.106,
+        "z": 35.7
+      },
+      "width": 12,
+      "depth": 12,
+      "height": 5,
+      "spawn": {
+        "x": 396,
+        "y": 0.106,
+        "z": 35.7
+      },
+      "initialCamera": {
+        "eye": {
+          "x": 385.2,
+          "y": 3.016,
+          "z": 34.4
+        },
+        "target": {
+          "x": 396,
+          "y": 1.206,
+          "z": 35.7
+        }
+      },
+      "photoViews": [
+        {
+          "label": "红绸打了个结",
+          "foot": {
+            "x": 396,
+            "y": 0.106,
+            "z": 35.7
+          },
+          "bearing": 222,
+          "tilt": 9,
+          "zoom": 1.05,
+          "hint": "木亭西边"
+        }
+      ],
+      "accentColor": "#cc543b",
+      "wallColor": "#305676",
+      "floorColor": "#dab78b",
+      "openHours": {
+        "openHour": 0,
+        "closeHour": 24
+      },
+      "cityChunkIds": [
+        "terrain_roads_other",
+        "terrain_roads_studio",
+        "district_donggu_rest"
+      ],
+      "hideSyntheticGeometry": true,
+      "colliders": []
+    }
+  ],
+  "doors": [
+    {
+      "id": "door.folio.front",
+      "siteId": "site.anfu.folio",
+      "label": "折页书店临街门",
+      "x": 29.6,
+      "y": 0.01,
+      "z": -42.8,
+      "width": 1.8,
+      "clearanceDepth": 1.4,
+      "openHour": 9,
+      "closeHour": 21
+    },
+    {
+      "id": "door.studio.front",
+      "siteId": "site.donggu.studio",
+      "label": "Kuro 工作室一层玻璃门",
+      "x": 405.2,
+      "y": 0.01,
+      "z": -41.5,
+      "width": 2.4,
+      "clearanceDepth": 1.8,
+      "openHour": 8,
+      "closeHour": 23
+    },
+    {
+      "id": "door.oside.front",
+      "siteId": "site.donggu.oside",
+      "label": "黑胶税正门",
+      "x": 365,
+      "y": 0.01,
+      "z": -49.6,
+      "width": 1.8,
+      "clearanceDepth": 1.4,
+      "openHour": 10,
+      "closeHour": 22
+    },
+    {
+      "id": "door.ray.front",
+      "siteId": "site.donggu.ray",
+      "label": "白眼正门",
+      "x": 422.5,
+      "y": 0.01,
+      "z": -51.4,
+      "width": 1.6,
+      "clearanceDepth": 1.4,
+      "openHour": 10,
+      "closeHour": 21.5
+    },
+    {
+      "id": "door.studio.west",
+      "siteId": "site.donggu.studio",
+      "label": "Kuro 工作室西侧玻璃门（实测开口）",
+      "x": 405.12,
+      "y": 0.001,
+      "z": -31.95,
+      "width": 3.46,
+      "clearanceDepth": 2.2,
+      "openHour": 8,
+      "closeHour": 23
+    }
+  ],
+  "placedAssets": [
+    {
+      "id": "pa.folio.stool",
+      "siteId": "site.anfu.folio",
+      "faceId": "F1",
+      "assetId": "collection/alarm",
+      "label": "FOLIO 窗边小闹钟",
+      "packFile": "4df07ff9ed12.pack",
+      "x": 31.8,
+      "y": 0.95,
+      "z": -36.5,
+      "yaw": 0.35,
+      "scale": 1.2,
+      "solid": false,
+      "faces": 4356,
+      "calls": 30,
+      "bytes": 25733
+    }
+  ],
+  "residents": [
+    {
+      "id": "npc.zhou_chi",
+      "siteId": "site.donggu.oside",
+      "name": "周弛",
+      "role": "黑胶税驻店选片人",
+      "walkSpeed": 1.0916,
+      "shirtColor": "#283f44",
+      "castPackId": "dg_vinyl",
+      "occupation": {
+        "craft": "黑胶税驻店选片、扶盘试听、防静电清洁与顾客接待",
+        "workwearPurpose": "垂顺防静电深墨青棉麻开襟驻店工作衫，无金属硬扣刮盘、袖口贴腕不扫唱针、耳机贴颈、拭布归袋",
+        "tools": "监听头戴耳机、左胸窄袋防静电炭纤拭布、12 寸唱片封套",
+        "hemCoverageRule": "前摆覆盖 0.80–0.95 / 后摆 0.98–1.10（盖过腰胯，无外露白摆）",
+        "partners": "苏霁（底片换封套水印）、裴烁（招牌 E 字弧度）",
+        "signatureClips": [
+          "WipeSleeve",
+          "CheckSleeve",
+          "ToeTap"
+        ]
+      },
+      "lines": {
+        "default": "我出去听听。隔着一扇玻璃，还能听见我抢拍吗？",
+        "inProgress": "我有点怕苏霁那张照片。跑调就一秒，照片可得挂好久。",
+        "completed": "手一伸，又差点把那圈水印擦了。得，布收起来。",
+        "revisit": "今天有人来问，我笑那一段，能不能单买。",
+        "wave": "等我摘只耳机。"
+      },
+      "route": [
+        {
+          "id": "wp.zhou.1",
+          "x": 366.34,
+          "y": 0.01,
+          "z": -42.36,
+          "yaw": 1.53,
+          "seconds": 8,
+          "job": "craft"
+        },
+        {
+          "id": "wp.zhou.door_out",
+          "x": 365,
+          "y": 0.01,
+          "z": -46.2,
+          "yaw": 3.14,
+          "seconds": 0.4,
+          "job": "scan"
+        },
+        {
+          "id": "wp.zhou.2",
+          "x": 367.9,
+          "y": 0.01,
+          "z": -50.8,
+          "yaw": -0.4,
+          "seconds": 5.5,
+          "job": "scan"
+        },
+        {
+          "id": "wp.zhou.3",
+          "x": 363.8,
+          "y": 0.01,
+          "z": -49.3,
+          "yaw": 0.34,
+          "seconds": 5,
+          "job": "window"
+        },
+        {
+          "id": "wp.zhou.door_in",
+          "x": 365,
+          "y": 0.01,
+          "z": -46.2,
+          "yaw": 0,
+          "seconds": 0.4,
+          "job": "scan"
+        }
+      ],
+      "schedule": [
+        {
+          "id": "sch.zhou.morning",
+          "startHour": 9,
+          "endHour": 13,
+          "siteId": "site.donggu.oside",
+          "x": 366.34,
+          "z": -42.36,
+          "activity": "开店试唱针与校验第 07 号盘",
+          "job": "craft"
+        },
+        {
+          "id": "sch.zhou.afternoon",
+          "startHour": 13,
+          "endHour": 18,
+          "siteId": "site.donggu.oside",
+          "x": 363.8,
+          "z": -49.3,
+          "activity": "整理黑胶橱窗",
+          "job": "window"
+        },
+        {
+          "id": "sch.zhou.evening",
+          "startHour": 18,
+          "endHour": 22,
+          "siteId": "site.donggu.oside",
+          "x": 367.9,
+          "z": -50.8,
+          "activity": "晚场 B 面选片迎客",
+          "job": "scan"
+        }
+      ]
+    },
+    {
+      "id": "npc.pei_shuo",
+      "siteId": "site.donggu.tilt",
+      "name": "裴烁",
+      "role": "灯牌绘制者",
+      "walkSpeed": 1.13176,
+      "shirtColor": "#ddd6c7",
+      "castPackId": "dg_lamp",
+      "occupation": {
+        "craft": "灯牌字样手绘、非卖品字距校准、白眼借镜核色温、黑胶税招牌最后一笔红 X 的收尾",
+        "workwearPurpose": "单件连续重磅未漂原棉手绘连体工装服 + 后背风琴活褶 + 双膝耐磨炭灰补片（告别校服与分体短摆）",
+        "tools": "右大腿三格画笔/马克笔/卷尺竖插袋、左胸色温校样片平袋、按扣收紧腕口",
+        "hemCoverageRule": "连续一体连体工装构造（前门襟过腰线至裆上止点，裆底留 3.5 cm 蹲起余量）",
+        "partners": "周弛（黑胶税招牌）",
+        "signatureClips": [
+          "TurnMarker"
+        ]
+      },
+      "lines": {
+        "default": "我画灯牌，退三步才收笔。你去摇钱牛读读价钱，就知道为什么。",
+        "inProgress": "我收笔爱往上挑。周弛也是，他拿嗓子挑。",
+        "completed": "他非说那一笔画歪了。我让他照着唱了一遍。",
+        "revisit": "周弛来借笔。我问他改哪儿，他说，签个名。",
+        "wave": "当心，笔尖还湿。"
+      },
+      "route": [
+        {
+          "id": "wp.pei.1",
+          "x": 387.34,
+          "y": 0.01,
+          "z": -61.67,
+          "yaw": -2.56,
+          "seconds": 6.4,
+          "job": "craft"
+        },
+        {
+          "id": "wp.pei.2",
+          "x": 389.5,
+          "y": 0.01,
+          "z": -61.35,
+          "yaw": 3.14,
+          "seconds": 4.7,
+          "job": "window"
+        },
+        {
+          "id": "wp.pei.3",
+          "x": 383.62,
+          "y": 0.01,
+          "z": -61.41,
+          "yaw": 2.98,
+          "seconds": 5.2,
+          "job": "observe"
+        }
+      ],
+      "schedule": [
+        {
+          "id": "sch.pei.morning",
+          "startHour": 10,
+          "endHour": 14,
+          "siteId": "site.donggu.tilt",
+          "x": 387.34,
+          "z": -61.67,
+          "activity": "校准金标街灯牌字距",
+          "job": "craft"
+        },
+        {
+          "id": "sch.pei.afternoon",
+          "startHour": 14,
+          "endHour": 21.5,
+          "siteId": "site.donggu.ray",
+          "x": 421.35,
+          "z": -45.06,
+          "activity": "去白眼借一副样镜，核对灯箱的色温",
+          "job": "observe"
+        }
+      ]
+    },
+    {
+      "id": "npc.su_ji",
+      "siteId": "site.donggu.river",
+      "name": "苏霁",
+      "role": "黑证冲印铺摄影师",
+      "walkSpeed": 1.12586,
+      "shirtColor": "#3e4239",
+      "castPackId": "dg_paper",
+      "occupation": {
+        "craft": "黑证暗房取底片、逆光检视底片与南岸灯廊接触印相校对（纪实摄影师，非冲洗线工人）",
+        "workwearPurpose": "长款防反光哑光泥炭橄榄棉尼外勤摄影衬衫 + 半卷小臂袖口（手指零阻碍捏底片，废除短夹克与装饰斜带）",
+        "tools": "左胸 135/120 无酸护片袋与 8x 观片放大镜、右胸接触印相夹片",
+        "hemCoverageRule": "前摆覆盖 0.85–0.98 / 后摆 1.00–1.13（无外露白摆）",
+        "partners": "周弛（以逆光正片赔封套水印）",
+        "signatureClips": [
+          "CheckNegative"
+        ]
+      },
+      "lines": {
+        "default": "我在挑周弛的照片。他要嘴闭着的。那可真难。",
+        "inProgress": "那天我碰翻了药水，周弛先救盘，后救我的鞋。",
+        "completed": "我拿正片赔他一个封套。他倒来问，有没有拍到下一秒。",
+        "revisit": "下一张我也洗了。周弛低头擦鞋，耳机快掉进水里了。",
+        "wave": "等一下，我手里捏着底片。"
+      },
+      "route": [
+        {
+          "id": "wp.suji.1",
+          "x": 412,
+          "y": -0.12,
+          "z": 82.5,
+          "yaw": 0.58,
+          "seconds": 6.5,
+          "job": "window"
+        },
+        {
+          "id": "wp.suji.2",
+          "x": 420,
+          "y": -0.12,
+          "z": 82,
+          "yaw": -2.31,
+          "seconds": 5.2,
+          "job": "craft"
+        },
+        {
+          "id": "wp.suji.3",
+          "x": 429.5,
+          "y": -0.12,
+          "z": 85.3,
+          "yaw": -0.21,
+          "seconds": 7,
+          "job": "observe"
+        },
+        {
+          "id": "wp.suji.clear",
+          "x": 418.2,
+          "y": -0.12,
+          "z": 81.6,
+          "yaw": -1.5,
+          "seconds": 0.4,
+          "job": "scan"
+        }
+      ],
+      "schedule": [
+        {
+          "id": "sch.suji.morning",
+          "startHour": 9,
+          "endHour": 15,
+          "siteId": "site.donggu.river",
+          "x": 412,
+          "z": 82.5,
+          "activity": "在黑证暗房检视接触印相",
+          "job": "window"
+        },
+        {
+          "id": "sch.suji.afternoon",
+          "startHour": 15,
+          "endHour": 22,
+          "siteId": "site.donggu.river",
+          "x": 429.5,
+          "z": 85.3,
+          "activity": "沿南岸灯廊校对样片",
+          "job": "observe"
+        }
+      ]
+    },
+    {
+      "id": "npc.ke_he",
+      "siteId": "site.donggu.melt",
+      "name": "柯禾",
+      "role": "粉笔画师",
+      "walkSpeed": 1.32,
+      "shirtColor": "#455a73",
+      "castPackId": "dg_ke",
+      "heightM": 1.64,
+      "occupation": {
+        "craft": "摇钱牛橱窗玻璃反字与高架桥下的黑板价目粉笔画师",
+        "workwearPurpose": "耐粉尘水洗石板蓝长款画师罩衫 + 亚麻灰前胸口袋围片 + 罗纹防尘收口袖（与灯牌手绘连体服区分）",
+        "tools": "腰腹分色粉笔插槽（白/暖黄/樱桃红）、湿海绵擦口袋、左胯擦布环",
+        "hemCoverageRule": "前摆覆盖 0.91–1.08 / 后摆 1.00–1.15（中长罩衫微 A 字不卡步）",
+        "partners": "无固定搭档（独行画师）",
+        "signatureClips": [
+          "CheckGlare"
+        ]
+      },
+      "lines": {
+        "default": "我在摇钱牛写的三十八。刚有人问，三块，还是八块？借你半截红粉笔，你会怎么改？",
+        "inProgress": "画灯牌那位总说，退三步看。我一退，人家就以为我也来排队。",
+        "completed": "总算没人问价了。现在都问我，樱桃味的还有吗？",
+        "revisit": "今天又有个人点樱桃。我把红粉笔往兜里塞了塞。",
+        "wave": "别拍手，我这儿能起雾。"
+      },
+      "route": [
+        {
+          "id": "wp.ke.1",
+          "x": 390.04,
+          "y": 0.01,
+          "z": -24.92,
+          "yaw": 0.28,
+          "seconds": 3.5,
+          "job": "scan"
+        },
+        {
+          "id": "wp.ke.mid_w1",
+          "x": 390.8,
+          "y": 0.01,
+          "z": -11.5,
+          "yaw": 0.1,
+          "seconds": 0.3,
+          "job": "scan"
+        },
+        {
+          "id": "wp.ke.mid_w2",
+          "x": 391.2,
+          "y": 0.01,
+          "z": -5.63,
+          "yaw": 1.57,
+          "seconds": 0.3,
+          "job": "scan"
+        },
+        {
+          "id": "wp.ke.2",
+          "x": 394.56,
+          "y": 0.01,
+          "z": -5.63,
+          "yaw": 1.76,
+          "seconds": 6.4,
+          "job": "window"
+        },
+        {
+          "id": "wp.ke.mid_w3",
+          "x": 391.2,
+          "y": 0.01,
+          "z": -5.63,
+          "yaw": -2,
+          "seconds": 0.3,
+          "job": "scan"
+        },
+        {
+          "id": "wp.ke.3",
+          "x": 389.37,
+          "y": 0.01,
+          "z": -10.06,
+          "yaw": 1.18,
+          "seconds": 3.2,
+          "job": "observe"
+        }
+      ],
+      "schedule": [
+        {
+          "id": "sch.ke.all",
+          "startHour": 9,
+          "endHour": 22,
+          "siteId": "site.donggu.melt",
+          "x": 394.56,
+          "z": -5.63,
+          "activity": "在高架和摇钱牛广场画黑板字",
+          "job": "window"
+        }
+      ]
+    },
+    {
+      "id": "npc.yu_huang",
+      "siteId": "site.donggu.melt",
+      "name": "余晃",
+      "role": "剧团灯光师",
+      "walkSpeed": 1.152,
+      "shirtColor": "#24282e",
+      "castPackId": "dg_yu",
+      "heightM": 1.86,
+      "occupation": {
+        "craft": "剧团舞台灯光装台、走线、调光与 2900K 色温校准（与米珂踩八拍测灯位）",
+        "workwearPurpose": "全哑光吸光深炭黑防撕裂装台夹克 + 立体护膝工装裤（绝不抢舞台光、抬臂不露腰、防勾电缆）",
+        "tools": "左胸三格 2900K 滤色片插袋、对讲/手电挂环、右胯电工胶带卷与扳手软布环",
+        "hemCoverageRule": "前摆覆盖 0.87–0.98 / 后摆 1.00–1.11（深灰打底，无露白内搭）",
+        "partners": "米珂（踩八拍灯位对拍）",
+        "signatureClips": [
+          "SightLight"
+        ]
+      },
+      "lines": {
+        "default": "我在八号擂台贴了两排记号。米珂偏要我给没人的那排也打灯。",
+        "inProgress": "你看我这卷胶带。她每说一次「就这儿」，我就得撕一截。",
+        "completed": "我等着收线呢。最后那盏一亮，她又从头走了。",
+        "revisit": "今天我特意走慢了。她也慢。两个人在街口磨了半天。",
+        "wave": "我看见了，别替我数啊。"
+      },
+      "route": [
+        {
+          "id": "wp.yu.1",
+          "x": 383.61,
+          "y": 0.01,
+          "z": -30.94,
+          "yaw": 0.98,
+          "seconds": 3.6,
+          "job": "scan"
+        },
+        {
+          "id": "wp.yu.2",
+          "x": 383.34,
+          "y": 0.01,
+          "z": -26.48,
+          "yaw": 1.99,
+          "seconds": 5.7,
+          "job": "observe"
+        },
+        {
+          "id": "wp.yu.3",
+          "x": 383.42,
+          "y": 0.01,
+          "z": -28.33,
+          "yaw": -2.16,
+          "seconds": 3.4,
+          "job": "scan"
+        }
+      ],
+      "schedule": [
+        {
+          "id": "sch.yu.all",
+          "startHour": 10,
+          "endHour": 17,
+          "siteId": "site.donggu.melt",
+          "x": 383.61,
+          "z": -30.94,
+          "activity": "与米珂沿东谷西步道试步数拍",
+          "job": "observe"
+        },
+        {
+          "id": "sch.yu.footlights",
+          "startHour": 17,
+          "endHour": 22,
+          "siteId": "site.donggu.eight",
+          "x": 401.72,
+          "z": 33.9125,
+          "activity": "在圆台东侧抬手比灯，等米珂回头",
+          "job": "observe"
+        }
+      ]
+    },
+    {
+      "id": "npc.mi_ke",
+      "siteId": "site.donggu.melt",
+      "name": "米珂",
+      "role": "编舞",
+      "walkSpeed": 1.108,
+      "shirtColor": "#5c514b",
+      "castPackId": "dg_mi",
+      "heightM": 1.71,
+      "occupation": {
+        "craft": "东谷街头当代舞编舞排练、带余晃错拍起步与转身示范",
+        "workwearPurpose": "肩背贴合结构排练叠穿针织 + 踝部微收高垂坠阔腿排练裤 + 薄软底现代舞排练运动鞋（非礼服鞋）",
+        "tools": "黑框眼镜、清晰观察肩胛扭转与落脚拍子的排练服装结构",
+        "hemCoverageRule": "前摆覆盖 0.75–0.90 / 后摆 0.92–1.05（盖住腰胯、转身不拖沓）",
+        "partners": "余晃（步道错拍与互等）",
+        "signatureClips": [
+          "MarkCounts"
+        ]
+      },
+      "lines": {
+        "default": "两个人迎面走，往同一边让了两回。第三回呢？八号擂台，空的那排借你。",
+        "inProgress": "余晃数到八就回头找我。我偏想看他等人的那两秒。",
+        "completed": "我把鞠躬删了。你那一下，就够收场了。",
+        "revisit": "排到最后，有个人穿过去赶车。我想请他再赶一趟。",
+        "wave": "慢点儿。刚才那只手，再来一次。"
+      },
+      "route": [
+        {
+          "id": "wp.mi.1",
+          "x": 386.21,
+          "y": 0.01,
+          "z": -30.83,
+          "yaw": -1.84,
+          "seconds": 3.6,
+          "job": "scan"
+        },
+        {
+          "id": "wp.mi.2",
+          "x": 386.05,
+          "y": 0.01,
+          "z": -26.64,
+          "yaw": -1.04,
+          "seconds": 5.5,
+          "job": "window"
+        },
+        {
+          "id": "wp.mi.3",
+          "x": 386.13,
+          "y": 0.01,
+          "z": -28.27,
+          "yaw": -1.46,
+          "seconds": 3.6,
+          "job": "observe"
+        }
+      ],
+      "schedule": [
+        {
+          "id": "sch.mi.all",
+          "startHour": 10,
+          "endHour": 17,
+          "siteId": "site.donggu.melt",
+          "x": 386.21,
+          "z": -30.83,
+          "activity": "沿高架步道排练步点",
+          "job": "observe"
+        },
+        {
+          "id": "sch.mi.last",
+          "startHour": 17,
+          "endHour": 22,
+          "siteId": "site.donggu.eight",
+          "x": 401.337,
+          "z": 38.2025,
+          "activity": "站在靠桥的最后一拍，试一个不用鞠躬的谢幕",
+          "job": "observe"
+        }
+      ]
+    },
+    {
+      "id": "npc.shen",
+      "siteId": "site.anfu.folio",
+      "name": "沈老板",
+      "role": "FOLIO 书店主理人",
+      "walkSpeed": 0.84,
+      "shirtColor": "#8d5b3e",
+      "modelPackFile": "ac2f8d2bc1e5.pack",
+      "lines": {
+        "default": "我想把新刊的封面贴到东墙上。一下雨就知道，哪一块檐够宽。",
+        "inProgress": "你排你的，雨停了也照贴。",
+        "completed": "看，刚才那个又倒退两步，想把整张看全。",
+        "revisit": "有人拿着新刊出去，跟墙上那本比大小。还挺认真。",
+        "wave": "慢点儿，书堆得高，我看见你了。"
+      },
+      "route": [
+        {
+          "id": "wp.shen.1",
+          "x": 30.8,
+          "y": 0.01,
+          "z": -41.4,
+          "yaw": 2.85,
+          "seconds": 10,
+          "job": "observe"
+        },
+        {
+          "id": "wp.shen.2",
+          "x": 28.9,
+          "y": 0.01,
+          "z": -40.7,
+          "yaw": 0.25,
+          "seconds": 8,
+          "job": "window"
+        },
+        {
+          "id": "wp.shen.3",
+          "x": 29.8,
+          "y": 0.01,
+          "z": -42.1,
+          "yaw": 3.05,
+          "seconds": 7,
+          "job": "scan"
+        }
+      ],
+      "schedule": [
+        {
+          "id": "sch.shen.morning",
+          "startHour": 9,
+          "endHour": 12,
+          "siteId": "site.anfu.folio",
+          "x": 30.8,
+          "z": -41.4,
+          "activity": "开门迎客理刊",
+          "job": "observe"
+        },
+        {
+          "id": "sch.shen.afternoon",
+          "startHour": 12,
+          "endHour": 17,
+          "siteId": "site.anfu.folio",
+          "x": 28.9,
+          "z": -40.7,
+          "activity": "照看东窗展架",
+          "job": "window"
+        },
+        {
+          "id": "sch.shen.evening",
+          "startHour": 17,
+          "endHour": 21,
+          "siteId": "site.anfu.folio",
+          "x": 29.8,
+          "z": -42.1,
+          "activity": "檐下收书闲聊",
+          "job": "scan"
+        }
+      ]
+    },
+    {
+      "id": "npc.zhi",
+      "siteId": "site.anfu.folio",
+      "name": "阿枝",
+      "role": "花艺与手作摊主",
+      "walkSpeed": 0.8,
+      "shirtColor": "#4c7a57",
+      "modelPackFile": "31999a0b707c.pack",
+      "lines": {
+        "default": "我把花往檐下挪了挪。沈老板进出，得侧身了。",
+        "inProgress": "他看墙，我看花。左右各让半步，刚好。",
+        "completed": "还好，叶尖刚好碰不到刊名。",
+        "revisit": "今天有人照着海报找书，我拿花枝给他指了指。",
+        "wave": "檐下不湿，过来歇会儿。"
+      },
+      "route": [
+        {
+          "id": "wp.zhi.1",
+          "x": 34.4,
+          "y": 0.01,
+          "z": -43.2,
+          "yaw": -1.25,
+          "seconds": 9,
+          "job": "craft"
+        },
+        {
+          "id": "wp.zhi.2",
+          "x": 33.1,
+          "y": 0.01,
+          "z": -42.6,
+          "yaw": -0.35,
+          "seconds": 8,
+          "job": "window"
+        }
+      ],
+      "schedule": [
+        {
+          "id": "sch.zhi.morning",
+          "startHour": 8.5,
+          "endHour": 14,
+          "siteId": "site.anfu.folio",
+          "x": 34.4,
+          "z": -43.2,
+          "activity": "给花盆喷雾修枝",
+          "job": "craft"
+        },
+        {
+          "id": "sch.zhi.afternoon",
+          "startHour": 14,
+          "endHour": 19.5,
+          "siteId": "site.anfu.folio",
+          "x": 33.1,
+          "z": -42.6,
+          "activity": "照看转角花架",
+          "job": "window"
+        }
+      ]
+    },
+    {
+      "id": "npc.lu_bo",
+      "siteId": "site.donghu.pier",
+      "name": "陆伯",
+      "role": "东湖码头老钓客",
+      "walkSpeed": 0.72,
+      "shirtColor": "#4e6378",
+      "modelPackFile": "4450fb1ddf8c.pack",
+      "lines": {
+        "default": "东湖的风从南边吹过来，摩艾影子拉长就该收竿了。",
+        "inProgress": "早市这会儿正热闹，过会儿去看看四尊石头猫狗。",
+        "completed": "这趟跨面走下来，湖面看着更宽了吧。",
+        "revisit": "又绕回东湖啦？今天水面比昨天更静。",
+        "wave": "慢慢走，岸边不滑。"
+      },
+      "route": [
+        {
+          "id": "wp.lu.1",
+          "x": 36.4,
+          "y": 0.01,
+          "z": 387.5,
+          "yaw": 0.2,
+          "seconds": 10,
+          "job": "observe"
+        },
+        {
+          "id": "wp.lu.2",
+          "x": 33.5,
+          "y": 0.01,
+          "z": 388.2,
+          "yaw": -0.4,
+          "seconds": 9,
+          "job": "rest"
+        }
+      ],
+      "schedule": [
+        {
+          "id": "sch.lu.morning",
+          "startHour": 6,
+          "endHour": 12,
+          "siteId": "site.donghu.pier",
+          "x": 36.4,
+          "z": 387.5,
+          "activity": "早市码头观水",
+          "job": "observe"
+        },
+        {
+          "id": "sch.lu.afternoon",
+          "startHour": 12,
+          "endHour": 18,
+          "siteId": "site.donghu.pier",
+          "x": 33.5,
+          "z": 388.2,
+          "activity": "长椅歇脚晒太阳",
+          "job": "rest"
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "id": "action.flip_record",
+      "capability": "device",
+      "label": "试听背面",
+      "verb": "试听 B 面",
+      "keyHint": "B",
+      "interruptible": false,
+      "description": "既有黑胶税店内黑胶试听互动。"
+    },
+    {
+      "id": "action.align_lens",
+      "capability": "device",
+      "label": "错开镜片",
+      "verb": "对齐镜片",
+      "keyHint": "B",
+      "interruptible": false,
+      "description": "既有白眼店内镜片错位检视互动。"
+    },
+    {
+      "id": "action.talk_resident",
+      "capability": "resident",
+      "label": "与居民交谈",
+      "verb": "交谈",
+      "keyHint": "E",
+      "interruptible": false,
+      "description": "通用居民对话交互动作。"
+    },
+    {
+      "id": "action.prepare_layout",
+      "capability": "device",
+      "label": "创作桌排样",
+      "verb": "调整版式",
+      "keyHint": "B",
+      "interruptible": true,
+      "activityTitle": "长桌上排一排",
+      "activityHint": "摊开纸样，先把边角对齐。",
+      "description": "在Kuro 工作室现有协作桌完成版式与透明盘封套确认，支持中途取消并续做。"
+    },
+    {
+      "id": "action.melt_serve",
+      "capability": "device",
+      "label": "挤一支软冰",
+      "verb": "现挤软冰（¥38）",
+      "keyHint": "B",
+      "interruptible": false,
+      "description": "触发摇钱牛真实软冰机转盘与螺旋甜筒（白桃海盐 / 蓝莓优酪 / 黑糖焙茶 / 断拍黑胶）。"
+    },
+    {
+      "id": "action.kickturn_deck",
+      "capability": "device",
+      "label": "试滑蓝红板面",
+      "verb": "拨动滑板坡",
+      "keyHint": "B",
+      "interruptible": false,
+      "description": "在九号码头磕街滑板坡拨动红蓝双板面并查看桥下动线。"
+    },
+    {
+      "id": "action.eyepiece_view",
+      "capability": "device",
+      "label": "河岸目镜取景",
+      "verb": "贴近目镜 F2",
+      "keyHint": "B",
+      "interruptible": false,
+      "description": "通过南岸目镜 F2 望向东谷天际线与拱桥水影。"
+    },
+    {
+      "id": "action.terrace_listen",
+      "capability": "device",
+      "label": "蓝梯露台试听",
+      "verb": "预约六席试听",
+      "keyHint": "B",
+      "interruptible": false,
+      "description": "在浮标会二层蓝梯露台查看六席滨水试听位。"
+    },
+    {
+      "id": "action.deliver_work",
+      "capability": "delivery",
+      "label": "交付并挂展",
+      "verb": "交付成品",
+      "keyHint": "B",
+      "interruptible": false,
+      "description": "通用单次交付与展示位上墙动作，支持防重复交付。"
+    },
+    {
+      "id": "action.inspect_display",
+      "capability": "display",
+      "label": "查看展示位",
+      "verb": "查看展示",
+      "keyHint": "B",
+      "interruptible": false,
+      "description": "查看已挂展或待挂展的橱窗/墙面/可替换展示槽位。"
+    },
+    {
+      "id": "action.try_count",
+      "capability": "device",
+      "label": "试走空的那排",
+      "verb": "试走一遍",
+      "keyHint": "B",
+      "interruptible": true,
+      "activityTitle": "借你一个转身",
+      "activityHint": "从靠街的红记号，沿空着的那排脚印往桥边走。",
+      "description": "在木台西侧起步，沿空着的脚印向桥走。"
+    },
+    {
+      "id": "action.end_count",
+      "capability": "device",
+      "label": "最后一盏灯",
+      "verb": "收个尾",
+      "keyHint": "B",
+      "interruptible": false,
+      "description": "在第二道红记号上，决定脚灯最后停在哪儿。"
+    },
+    {
+      "id": "action.try_chalk",
+      "capability": "device",
+      "label": "借半截红粉笔",
+      "verb": "试试这支粉笔",
+      "keyHint": "B",
+      "interruptible": true,
+      "activityTitle": "三块，还是八块？",
+      "activityHint": "柜台上写着 ¥38。贴着看，倒是清清楚楚。",
+      "description": "站到西边檐外看一眼，回来在柜台上添最后一笔。"
+    },
+    {
+      "id": "action.read_chalk",
+      "capability": "device",
+      "label": "从檐外看价钱",
+      "verb": "回头看看",
+      "keyHint": "B",
+      "interruptible": false,
+      "description": "从街上回望柜台的砖缝和反光。"
+    },
+    {
+      "id": "action.quay_dynamo",
+      "capability": "device",
+      "label": "修补摊",
+      "verb": "转轮发电",
+      "keyHint": "E",
+      "interruptible": false,
+      "description": "拨动修车台的旧轮子，点亮棚下的灯。"
+    },
+    {
+      "id": "action.wind_print",
+      "capability": "device",
+      "label": "风印",
+      "verb": "扳动滤镜",
+      "keyHint": "B",
+      "interruptible": false,
+      "description": "扳动临水的红柄。白天选的角度，天黑后还在。"
+    },
+    {
+      "id": "action.first_roll",
+      "capability": "device",
+      "label": "看看灯箱",
+      "verb": "看灯片",
+      "keyHint": "E",
+      "interruptible": false,
+      "description": "黑胶税和黑证暗房联合首展。唱片店送货口的红夹子下面，露着半截底片。"
+    },
+    {
+      "id": "action.tilt_pair",
+      "capability": "device",
+      "label": "试摆橱窗",
+      "verb": "试摆这一双",
+      "keyHint": "B",
+      "interruptible": false,
+      "description": "门两边各一只，是同一双样鞋。试搭两套出门的衣服，只摆橱窗，不下单。"
+    }
+  ],
+  "spots": [
+    {
+      "id": "spot.oside.turntable",
+      "siteId": "site.donggu.oside",
+      "kind": "device",
+      "actionId": "action.flip_record",
+      "label": "黑胶税试听台",
+      "promptText": "听听 B 面",
+      "x": 365,
+      "y": 0.01,
+      "z": -40,
+      "radius": 1.94,
+      "heightTolerance": 0.54,
+      "displayVisual": "record",
+      "displayColor": "#25333d"
+    },
+    {
+      "id": "spot.ray.lens",
+      "siteId": "site.donggu.ray",
+      "kind": "device",
+      "actionId": "action.align_lens",
+      "label": "白眼镜片台",
+      "promptText": "把镜片错开一点",
+      "x": 422.5,
+      "y": 0.01,
+      "z": -43,
+      "radius": 1.94,
+      "heightTolerance": 0.54,
+      "displayVisual": "lens",
+      "displayColor": "#3a7ce8"
+    },
+    {
+      "id": "spot.donggu.workdesk",
+      "siteId": "site.donggu.studio",
+      "kind": "device",
+      "actionId": "action.prepare_layout",
+      "label": "Kuro Studio 一楼长桌",
+      "promptText": "在长桌排样",
+      "x": 407.1,
+      "y": 0.005,
+      "z": -32.78,
+      "radius": 0.92,
+      "heightTolerance": 0.9,
+      "displayVisual": "sign",
+      "displayColor": "#1f8a70"
+    },
+    {
+      "id": "spot.donggu.melt_machine",
+      "siteId": "site.donggu.melt",
+      "kind": "device",
+      "actionId": "action.melt_serve",
+      "label": "现挤软冰 ¥38",
+      "promptText": "挤一支软冰",
+      "x": 396.8,
+      "y": 0.01,
+      "z": -6.22,
+      "radius": 2.35,
+      "heightTolerance": 0.8,
+      "displayVisual": "sign",
+      "displayColor": "#ff8565"
+    },
+    {
+      "id": "spot.donggu.kickturn",
+      "siteId": "site.donggu.river",
+      "kind": "device",
+      "actionId": "action.kickturn_deck",
+      "label": "磕街滑板坡",
+      "promptText": "拨一拨滑板",
+      "x": 372,
+      "y": 0.98,
+      "z": 44.3,
+      "radius": 2.8,
+      "heightTolerance": 1.6,
+      "displayVisual": "sign",
+      "displayColor": "#e85a2a"
+    },
+    {
+      "id": "spot.donggu.eyepiece",
+      "siteId": "site.donggu.river",
+      "kind": "device",
+      "actionId": "action.eyepiece_view",
+      "label": "南岸目镜",
+      "promptText": "看看桥那头",
+      "x": 403,
+      "y": -0.13,
+      "z": 77.4,
+      "radius": 2.6,
+      "heightTolerance": 1.2,
+      "finder": {
+        "eye": {
+          "x": 403,
+          "y": 1.28,
+          "z": 76.87
+        },
+        "bearing": 0,
+        "tilt": 0,
+        "sweep": 18,
+        "rise": 8,
+        "relief": 1.12
+      },
+      "displayVisual": "lens",
+      "displayColor": "#2d7ff9"
+    },
+    {
+      "id": "spot.donggu.darkroom_table",
+      "siteId": "site.donggu.river",
+      "kind": "display",
+      "actionId": "action.inspect_display",
+      "label": "黑证暗房印相灯面",
+      "promptText": "看看灯面",
+      "x": 413.5,
+      "y": -0.13,
+      "z": 83,
+      "radius": 2.6,
+      "heightTolerance": 1.5,
+      "displayVisual": "poster",
+      "displayColor": "#3f4956"
+    },
+    {
+      "id": "spot.donggu.current_terrace",
+      "siteId": "site.donggu.river",
+      "kind": "device",
+      "actionId": "action.terrace_listen",
+      "label": "浮标会二楼栏杆",
+      "promptText": "看看临河的六个座位",
+      "x": 370.18,
+      "y": 3.57,
+      "z": 88.5,
+      "radius": 2.8,
+      "heightTolerance": 2.2,
+      "displayVisual": "record",
+      "displayColor": "#2563eb"
+    },
+    {
+      "id": "spot.donggu.disc_delivery",
+      "siteId": "site.donggu.studio",
+      "kind": "delivery",
+      "actionId": "action.deliver_work",
+      "label": "Kuro Studio 首展签发台",
+      "promptText": "签发一号试压盘的首展",
+      "x": 406.52,
+      "y": 0.01,
+      "z": -39.28,
+      "radius": 0.88,
+      "heightTolerance": 0.9,
+      "displayVisual": "record",
+      "displayColor": "#1f8a70"
+    },
+    {
+      "id": "spot.donggu.disc_display",
+      "siteId": "site.donggu.oside",
+      "kind": "display",
+      "actionId": "action.inspect_display",
+      "label": "黑胶税临街唱片窗",
+      "promptText": "看看唱片窗",
+      "x": 362.63,
+      "y": 0.01,
+      "z": -47.1,
+      "radius": 2.4,
+      "heightTolerance": 1.8,
+      "displayVisual": "record",
+      "displayColor": "#ff6d2b"
+    },
+    {
+      "id": "spot.folio.delivery_east",
+      "siteId": "site.anfu.folio",
+      "kind": "delivery",
+      "actionId": "action.deliver_work",
+      "label": "折页 · 东墙",
+      "promptText": "贴摄影刊海报",
+      "x": 28.28,
+      "y": 0.01,
+      "z": -39.15,
+      "radius": 2.35,
+      "heightTolerance": 0.54,
+      "displayVisual": "poster",
+      "displayColor": "#e85a2a"
+    },
+    {
+      "id": "spot.folio.display_east",
+      "siteId": "site.anfu.folio",
+      "kind": "display",
+      "actionId": "action.inspect_display",
+      "label": "东墙的画框",
+      "promptText": "看看画框",
+      "x": 28.28,
+      "y": 1.45,
+      "z": -39.15,
+      "radius": 2.4,
+      "heightTolerance": 2.2,
+      "displayVisual": "poster",
+      "displayColor": "#e85a2a"
+    },
+    {
+      "id": "spot.donghu.board",
+      "siteId": "site.donghu.pier",
+      "kind": "display",
+      "actionId": "action.inspect_display",
+      "label": "东湖码头潮汐公告板",
+      "promptText": "看看码头的潮汐板",
+      "x": 35,
+      "y": 1.35,
+      "z": 389,
+      "radius": 2.5,
+      "heightTolerance": 2.2,
+      "displayVisual": "sign",
+      "displayColor": "#2d7fb8"
+    },
+    {
+      "id": "spot.donggu.first_red",
+      "siteId": "site.donggu.eight",
+      "kind": "device",
+      "actionId": "action.try_count",
+      "label": "圆台 · 空的一排",
+      "promptText": "从红记号起步",
+      "x": 398.663,
+      "y": 0.106,
+      "z": 33.1975,
+      "radius": 1.12,
+      "heightTolerance": 0.48
+    },
+    {
+      "id": "spot.donggu.fifth_red",
+      "siteId": "site.donggu.eight",
+      "kind": "device",
+      "actionId": "action.end_count",
+      "label": "圆台 · 第二道红记号",
+      "promptText": "试个收场",
+      "x": 398.663,
+      "y": 0.106,
+      "z": 36.0575,
+      "radius": 1.1,
+      "heightTolerance": 0.48
+    },
+    {
+      "id": "spot.donggu.chalk_price",
+      "siteId": "site.donggu.melt",
+      "kind": "device",
+      "actionId": "action.try_chalk",
+      "label": "摇钱牛 · 柜台上的 ¥38",
+      "promptText": "给价钱添一笔",
+      "x": 396.13,
+      "y": 0.006,
+      "z": -2.66,
+      "radius": 0.9,
+      "heightTolerance": 0.52
+    },
+    {
+      "id": "spot.donggu.chalk_read",
+      "siteId": "site.donggu.melt",
+      "kind": "device",
+      "actionId": "action.read_chalk",
+      "label": "摇钱牛 · 檐外",
+      "promptText": "从街上看价钱",
+      "x": 393.18,
+      "y": 0.006,
+      "z": -2.84,
+      "radius": 1.38,
+      "heightTolerance": 0.52
+    },
+    {
+      "id": "spot.donggu.quay_dynamo",
+      "siteId": "site.donggu.river",
+      "kind": "device",
+      "actionId": "action.quay_dynamo",
+      "label": "转轮点灯",
+      "promptText": "拧一圈红把手，给修补摊发电",
+      "x": 386.86,
+      "y": -0.13,
+      "z": 82.18,
+      "radius": 1.25,
+      "heightTolerance": 0.73
+    },
+    {
+      "id": "spot.donggu.wind_print",
+      "siteId": "site.donggu.river",
+      "kind": "device",
+      "actionId": "action.wind_print",
+      "label": "风印 · 扳动滤镜",
+      "promptText": "扳动红柄，给河面换一张底片",
+      "x": 406.56,
+      "y": -0.13,
+      "z": 75.03,
+      "radius": 1.45,
+      "heightTolerance": 1.2,
+      "displayVisual": "lens",
+      "displayColor": "#e95735"
+    },
+    {
+      "id": "spot.oside.roll_clip",
+      "siteId": "site.donggu.oside",
+      "kind": "device",
+      "actionId": "action.first_roll",
+      "label": "松开红夹子",
+      "promptText": "送货口夹着一袋底片，袋上写着「正门」。",
+      "x": 361.94,
+      "y": 0.001,
+      "z": -35.91,
+      "radius": 1.19,
+      "heightTolerance": 0.52
+    },
+    {
+      "id": "spot.oside.roll_caption",
+      "siteId": "site.donggu.oside",
+      "kind": "device",
+      "actionId": "action.first_roll",
+      "label": "看首展题签",
+      "promptText": "黑胶税 × 黑证暗房",
+      "x": 370.46,
+      "y": 0.01,
+      "z": -48.13,
+      "radius": 0.66,
+      "heightTolerance": 0.52
+    },
+    {
+      "id": "spot.donggu.tilt_pair",
+      "siteId": "site.donggu.tilt",
+      "kind": "device",
+      "actionId": "action.tilt_pair",
+      "label": "试摆橱窗",
+      "promptText": "红蓝各一只，是一双。",
+      "x": 386.55,
+      "y": 0.01,
+      "z": -58.88,
+      "radius": 0.66,
+      "heightTolerance": 0.54
+    }
+  ],
+  "quests": [
+    {
+      "id": "quest.oside_ray",
+      "title": "把走音留在 B 面",
+      "entrySiteId": "site.donggu.oside",
+      "revisitResidentId": "npc.zhou_chi",
+      "revisitLine": "今天有人来问，我笑那一段，能不能单买。",
+      "endText": "布呢？算了，收起来。",
+      "steps": [
+        {
+          "id": "step.oside.flip",
+          "siteId": "site.donggu.oside",
+          "trigger": "action",
+          "spotId": "spot.oside.turntable",
+          "actionId": "action.flip_record",
+          "time": "any",
+          "weather": "any",
+          "radius": 2.6,
+          "interruptible": false,
+          "goal": "在黑胶税试听台翻到 B 面",
+          "answer": "最后一个音拐了弯。静了一拍，有人先笑了。封套上也有半圈浅蓝。",
+          "reaction": "quiet"
+        },
+        {
+          "id": "step.ray.lens",
+          "siteId": "site.donggu.ray",
+          "trigger": "action",
+          "spotId": "spot.ray.lens",
+          "actionId": "action.align_lens",
+          "time": "any",
+          "weather": "any",
+          "radius": 2.6,
+          "interruptible": false,
+          "goal": "在白眼的镜片台看看那半圈蓝",
+          "answer": "两片镜子一错开，蓝线的尾巴往上一挑。像黑胶税招牌上那个红 X 的最后一笔。",
+          "reaction": "nod"
+        },
+        {
+          "id": "step.ray.talk_pei",
+          "siteId": "site.donggu.tilt",
+          "trigger": "talk",
+          "residentId": "npc.pei_shuo",
+          "actionId": "action.talk_resident",
+          "time": "any",
+          "weather": "any",
+          "radius": 2.8,
+          "interruptible": false,
+          "goal": "问裴烁那一笔怎么画的。上午在非卖品，下午两点去白眼",
+          "answer": "我照着周弛唱的那个弯儿画的。你回去问问，他是不是也在这儿笑的？",
+          "reaction": "speak"
+        },
+        {
+          "id": "step.oside.talk_zhou",
+          "siteId": "site.donggu.oside",
+          "trigger": "talk",
+          "residentId": "npc.zhou_chi",
+          "actionId": "action.talk_resident",
+          "time": "any",
+          "weather": "any",
+          "radius": 2.6,
+          "interruptible": false,
+          "goal": "回黑胶税，问问周弛是谁先笑的",
+          "answer": "我。那天我想把这声笑剪掉。现在听，倒是这声最准。",
+          "reaction": "keep"
+        }
+      ]
+    },
+    {
+      "id": "quest.folio_rain_commission",
+      "title": "雨檐下的摄影刊海报",
+      "entrySiteId": "site.anfu.folio",
+      "revisitResidentId": "npc.shen",
+      "revisitLine": "有人拿着新刊出去，跟墙上那本比大小。还挺认真。",
+      "endText": "原来是进来买一本小的。",
+      "steps": [
+        {
+          "id": "step.folio.accept_rain",
+          "siteId": "site.anfu.folio",
+          "trigger": "talk",
+          "residentId": "npc.shen",
+          "actionId": "action.talk_resident",
+          "time": "any",
+          "weather": "rain",
+          "radius": 2.8,
+          "interruptible": false,
+          "goal": "落雨时，去折页书店找沈老板看看东墙",
+          "answer": "看，檐下这块是干的。帮我把新刊封面排张海报？雨停了也照贴。",
+          "reaction": "speak"
+        },
+        {
+          "id": "step.studio.prep_layout",
+          "siteId": "site.donggu.studio",
+          "trigger": "action",
+          "spotId": "spot.donggu.workdesk",
+          "actionId": "action.prepare_layout",
+          "time": "any",
+          "weather": "any",
+          "radius": 2.6,
+          "interruptible": true,
+          "goal": "去 Kuro Studio 一楼长桌，把封面排成海报",
+          "answer": "刊名挪到了檐下那一边。带回折页，贴上东墙。",
+          "reaction": "nod"
+        },
+        {
+          "id": "step.folio.deliver_poster",
+          "siteId": "site.anfu.folio",
+          "trigger": "deliver",
+          "spotId": "spot.folio.delivery_east",
+          "actionId": "action.deliver_work",
+          "displaySpotId": "spot.folio.display_east",
+          "deliveryOnceKey": "folio.rain_poster.v1",
+          "time": "any",
+          "weather": "any",
+          "radius": 2.5,
+          "interruptible": false,
+          "goal": "回折页，把海报贴上东墙",
+          "answer": "海报贴好了，刊名刚好藏在檐下。",
+          "reaction": "nod"
+        },
+        {
+          "id": "step.folio.revisit_shen",
+          "siteId": "site.anfu.folio",
+          "trigger": "talk",
+          "residentId": "npc.shen",
+          "actionId": "action.talk_resident",
+          "time": "any",
+          "weather": "any",
+          "radius": 2.8,
+          "interruptible": false,
+          "goal": "问问沈老板，从街上看得清吗",
+          "answer": "看得清！刚才有个人站在街对面看，看完就往我这儿跑。",
+          "reaction": "speak"
+        }
+      ]
+    },
+    {
+      "id": "quest.donggu_clear_disc",
+      "title": "07 号企划 · 伞下的第一张",
+      "entrySiteId": "site.donggu.oside",
+      "revisitResidentId": "npc.zhou_chi",
+      "revisitLine": "我本来只想请你挑个地方。没想到这张盘，还真有人拐回来再看一次。",
+      "endText": "一号盘的首展定了。",
+      "steps": [
+        {
+          "id": "step.disc.meet_zhou",
+          "siteId": "site.donggu.oside",
+          "trigger": "talk",
+          "residentId": "npc.zhou_chi",
+          "actionId": "action.talk_resident",
+          "time": "any",
+          "weather": "any",
+          "radius": 2.8,
+          "interruptible": false,
+          "goal": "到黑胶税找周弛看看一号透明试压盘",
+          "answer": "这一号盘，头一回摆在哪儿，你来挑。拿我这半张票，过蓝桥找黑证暗房的苏霁换张正片。",
+          "reaction": "speak"
+        },
+        {
+          "id": "step.disc.darkroom_suji",
+          "siteId": "site.donggu.river",
+          "trigger": "talk",
+          "residentId": "npc.su_ji",
+          "actionId": "action.talk_resident",
+          "time": "any",
+          "weather": "any",
+          "radius": 3,
+          "interruptible": false,
+          "goal": "过蓝桥，沿南岸找黑证暗房的苏霁。把半张票换成逆光正片。",
+          "answer": "还真是那半张。我一直拿另一半垫放大镜呢。正片在袋里，带回 Kuro Studio 一楼长桌，跟封套叠起来看。",
+          "reaction": "nod"
+        },
+        {
+          "id": "step.disc.studio_collab",
+          "siteId": "site.donggu.studio",
+          "trigger": "action",
+          "spotId": "spot.donggu.workdesk",
+          "actionId": "action.prepare_layout",
+          "time": "any",
+          "weather": "any",
+          "radius": 0.92,
+          "interruptible": true,
+          "goal": "回 Kuro Studio 一楼长桌，把正片和封套叠起来。",
+          "answer": "两道弧合成一把伞。旁边签发台上空着一栏，写首展的地方。",
+          "reaction": "nod"
+        },
+        {
+          "id": "step.disc.choose_venue",
+          "siteId": "site.donggu.studio",
+          "trigger": "deliver",
+          "spotId": "spot.donggu.disc_delivery",
+          "actionId": "action.deliver_work",
+          "deliveryOnceKey": "donggu.clear_disc_07.v1",
+          "time": "any",
+          "weather": "any",
+          "radius": 0.88,
+          "interruptible": false,
+          "goal": "往里走几步，在一楼签发台挑个地方首展。",
+          "answer": "在首展那一栏写下了一个地名。",
+          "reaction": "keep",
+          "branchChoices": [
+            {
+              "id": "oside_window",
+              "label": "黑胶税临街唱片窗，给路过的人看（预约价 ¥680）",
+              "resultText": "一号盘回了黑胶税。斜过半步，看扇片把那把伞撑开。",
+              "displaySpotId": "spot.donggu.disc_display",
+              "displayLabel": "一号盘 · 唱片窗首展",
+              "revisitNote": "好多人到窗前都往旁边挪半步。我在店里，也跟着挪。"
+            },
+            {
+              "id": "darkroom_contact",
+              "label": "黑证暗房灯面，盘和封套分开摆",
+              "resultText": "暗房灯面上，盘和封套各占一边。光从那把伞里透出来。",
+              "displaySpotId": "spot.donggu.darkroom_table",
+              "displayLabel": "01/12 · 暗房对照",
+              "revisitNote": "我把盘和封套分开一摆，反倒看得出它们原来是一张。"
+            },
+            {
+              "id": "current_terrace",
+              "label": "浮标会蓝梯二楼，留给临河六个座位",
+              "resultText": "盘扣在浮标会二楼的栏杆上。沿栏数过去，正好六个座位。",
+              "displaySpotId": "spot.donggu.current_terrace",
+              "displayLabel": "01/12 · 浮标会六席",
+              "revisitNote": "我问哪一席听得最清楚。他们说，坐哪儿都听得见风。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quest.donggu_last_count",
+      "title": "最后一盏灯",
+      "entrySiteId": "site.donggu.eight",
+      "revisitResidentId": "npc.mi_ke",
+      "revisitLine": "排到最后，有个人穿过去赶车。我想请他再赶一趟。",
+      "endText": "散场那一步，留在了桥边。",
+      "steps": [
+        {
+          "id": "step.count.start",
+          "siteId": "site.donggu.eight",
+          "trigger": "action",
+          "spotId": "spot.donggu.first_red",
+          "actionId": "action.try_count",
+          "time": "any",
+          "weather": "any",
+          "radius": 1.12,
+          "interruptible": true,
+          "goal": "八号擂台，试走空的那排脚印",
+          "answer": "第一道光落在鞋尖。沿脚印往桥那头，还有一道红记号。",
+          "reaction": "quiet"
+        },
+        {
+          "id": "step.count.finish",
+          "siteId": "site.donggu.eight",
+          "trigger": "action",
+          "spotId": "spot.donggu.fifth_red",
+          "actionId": "action.end_count",
+          "time": "any",
+          "weather": "any",
+          "radius": 1.1,
+          "interruptible": false,
+          "goal": "走到下一道红记号，试个收场",
+          "answer": "走了四步，后四拍交给灯。",
+          "reaction": "quiet",
+          "branchChoices": [
+            {
+              "id": "hold",
+              "label": "我停在这儿，让灯走完",
+              "resultText": "光走到了台边。靠桥的空位还亮着。",
+              "revisitNote": "我试了你的停法。想追那道光，又忍住了。腿还挺酸。"
+            },
+            {
+              "id": "cross",
+              "label": "让灯回去接下一个人",
+              "resultText": "光走到台边，掉了个头。起步的地方又亮了。",
+              "revisitNote": "灯一回头，我就往旁边让。怪了，明知道那儿没人。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quest.donggu_cherries",
+      "title": "两颗樱桃",
+      "entrySiteId": "site.donggu.melt",
+      "revisitResidentId": "npc.ke_he",
+      "revisitLine": "今天又有个人点樱桃。我把红粉笔往兜里塞了塞。",
+      "endText": "¥38。价钱没变。",
+      "steps": [
+        {
+          "id": "step.chalk.borrow",
+          "siteId": "site.donggu.melt",
+          "trigger": "action",
+          "spotId": "spot.donggu.chalk_price",
+          "actionId": "action.try_chalk",
+          "time": "any",
+          "weather": "any",
+          "radius": 0.9,
+          "interruptible": true,
+          "goal": "看看摇钱牛柜台上那两个分得太开的数字",
+          "answer": "半截红粉笔。退到柜台西边的檐外，再看一眼价钱。",
+          "reaction": "quiet"
+        },
+        {
+          "id": "step.chalk.read",
+          "siteId": "site.donggu.melt",
+          "trigger": "enter",
+          "spotId": "spot.donggu.chalk_read",
+          "time": "any",
+          "weather": "any",
+          "radius": 1.38,
+          "interruptible": false,
+          "goal": "在柜台西边的檐外回头看一眼",
+          "answer": "一条砖缝，把三和八分成了两家的价钱。",
+          "reaction": "quiet"
+        },
+        {
+          "id": "step.chalk.draw",
+          "siteId": "site.donggu.melt",
+          "trigger": "action",
+          "spotId": "spot.donggu.chalk_price",
+          "actionId": "action.try_chalk",
+          "time": "any",
+          "weather": "any",
+          "radius": 0.9,
+          "interruptible": false,
+          "goal": "回柜台，用半截粉笔把两个数连起来",
+          "answer": "两个数连起来了。半截粉笔搁回原处。",
+          "reaction": "keep",
+          "branchChoices": [
+            {
+              "id": "stem",
+              "label": "给八的两个圈添一根长梗",
+              "resultText": "长梗弯到三的头顶。八还在，倒也长出了两颗樱桃。",
+              "revisitNote": "我从玻璃背面写字，常常弄反。现在有根梗，知道三在哪边了。"
+            },
+            {
+              "id": "pair",
+              "label": "画一道底线，线尾挂一对樱桃",
+              "resultText": "一道红线托住三和八。末梢一大一小，两颗樱桃。",
+              "revisitNote": "你画的那一大一小，有人问能不能点一大一小两支。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quest.donggu_first_roll",
+      "title": "会滚的唱片",
+      "entrySiteId": "site.donggu.oside",
+      "revisitLine": "周弛在送货单上补了一行。演奏，右前轮。",
+      "endText": "首展有两面。一面朝街，一面留给送货的人。",
+      "steps": [
+        {
+          "id": "step.first_roll.light",
+          "siteId": "site.donggu.oside",
+          "trigger": "action",
+          "spotId": "spot.oside.roll_clip",
+          "actionId": "action.first_roll",
+          "time": "any",
+          "weather": "any",
+          "radius": 1.19,
+          "interruptible": false,
+          "goal": "唱片店背后的送货口，有袋底片送错了门。",
+          "answer": "正门的底片，送到后门来了。苏霁拍的这张黑胶，怎么还带车把？",
+          "reaction": "quiet"
+        },
+        {
+          "id": "step.first_roll.hang",
+          "siteId": "site.donggu.oside",
+          "trigger": "action",
+          "spotId": "spot.oside.roll_clip",
+          "actionId": "action.first_roll",
+          "time": "any",
+          "weather": "any",
+          "radius": 1.19,
+          "interruptible": false,
+          "goal": "送货口灯箱里，一张是整辆车，一张只留了轮子。",
+          "answer": "两张都印了。周弛要给推车的人留一张。",
+          "reaction": "quiet",
+          "branchChoices": [
+            {
+              "id": "street_cart",
+              "label": "整辆车上街",
+              "resultText": "推车上了正门。送货口留了张特大的「黑胶」。",
+              "revisitNote": "苏霁的题签。「首展第一位到场的，早上六点半，带了四箱唱片。」"
+            },
+            {
+              "id": "street_wheel",
+              "label": "街上只露个轮子",
+              "resultText": "街上看着像唱片。绕到后门，才看得见车把。",
+              "revisitNote": "周弛的题签。「有人问转速。刚沿街推了一趟，得看谁推。」"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quest.donggu_tilt_pair",
+      "title": "一双鞋，隔扇门",
+      "entrySiteId": "site.donggu.tilt",
+      "revisitLine": "趁我低头描个字，两扇窗里的人都要出门了。",
+      "endText": "两只鞋尖，朝着同一个方向。",
+      "steps": [
+        {
+          "id": "step.tilt.pair",
+          "siteId": "site.donggu.tilt",
+          "trigger": "action",
+          "spotId": "spot.donggu.tilt_pair",
+          "actionId": "action.tilt_pair",
+          "time": "any",
+          "weather": "any",
+          "radius": 0.66,
+          "interruptible": false,
+          "goal": "右窗前那道红线，退到这儿能看全一双鞋。",
+          "answer": "左窗一只蓝的，右窗一只红的。原来是一双。",
+          "reaction": "quiet",
+          "branchChoices": [
+            {
+              "id": "to_oside",
+              "label": "红夹克配蓝鞋，像去黑胶税听歌",
+              "resultText": "蓝鞋尖一拐，两扇窗都朝着黑胶税。",
+              "revisitNote": "我正要把「双」描粗一圈呢。看鞋尖就懂了。"
+            },
+            {
+              "id": "to_ray",
+              "label": "红夹克配红鞋，像去白眼试眼镜",
+              "resultText": "红夹克换到右窗，跟红鞋一道去试眼镜。",
+              "revisitNote": "我两点去白眼校色。这俩倒先往那边拐了。"
+            }
+          ]
+        }
+      ],
+      "shopWindow": {
+        "fixture": "fashion",
+        "afterLabel": "看看这一双",
+        "host": "npc.pei_shuo",
+        "shift": "sch.pei.morning",
+        "styles": {
+          "to_oside": {
+            "direction": "west",
+            "day": "蓝鞋尖朝西。隔着几扇窗，就是黑胶税。",
+            "rain": "蓝鞋冲着黑胶税。下雨，倒适合听 B 面。",
+            "night": "窗一亮，红衣服领着两只鞋去听歌。",
+            "echo": {
+              "actor": "npc.zhou_chi",
+              "site": "site.donggu.oside",
+              "line": "那只蓝的是左脚吧？那就对了。这张唱片，我试了三遍，回回都是左脚先动。",
+              "label": "问周弛那只蓝鞋"
+            }
+          },
+          "to_ray": {
+            "direction": "east",
+            "day": "红上衣，红鞋尖。再往东，是白眼的大窗。",
+            "rain": "红夹克和红鞋挤到一扇窗里。都朝着白眼。",
+            "night": "灯底下，红鞋比红夹克还亮。",
+            "echo": {
+              "actor": "npc.pei_shuo",
+              "site": "site.donggu.ray",
+              "line": "我来借片灰镜。想试试隔着它，还能不能一眼认出那件红夹克。",
+              "label": "问裴烁那件红夹克"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "feedbackOverrides": {
+    "projectId": "anfu-2036",
+    "draftId": "draft.anfu.donggu1227",
+    "workbench": {
+      "projectId": "anfu-2036",
+      "draftId": "draft.anfu.donggu1227",
+      "enabled": true,
+      "stations": [
+        {
+          "siteId": "site.donggu.studio",
+          "module": "drafting-lamp",
+          "anchor": [
+            410.7,
+            0.005,
+            -34.16
+          ],
+          "radius": 0.62,
+          "position": [
+            410.646,
+            0.938,
+            -33.176
+          ],
+          "yaw": 1.5707963267948966,
+          "title": "Studio 30   /   K–30",
+          "pick": "试台灯",
+          "support": "fixtures",
+          "floor": 1
+        },
+        {
+          "siteId": "site.donggu.ray",
+          "module": "folding-eyewear",
+          "anchor": [
+            422.5,
+            0.01,
+            -43.06
+          ],
+          "radius": 1.19,
+          "position": [
+            422.65,
+            0.952,
+            -41.736
+          ],
+          "yaw": 3.141592653589793,
+          "title": "白眼   /   SE–01",
+          "pick": "拿起镜架",
+          "support": "optic / shell",
+          "stock": "optic / stock",
+          "art": {
+            "brandKey": "ray",
+            "marks": {
+              "ray": {
+                "bg": "#791B36",
+                "fg": "#FFF4D9",
+                "accent": "#86D8F1",
+                "paths": [
+                  {
+                    "d": "M2 28L11 19L62 14L56 35C53 45 47 49 36 49L23 49C14 49 9 45 6 37Z",
+                    "fill": "#FFF4D9"
+                  },
+                  {
+                    "d": "M10 30C23 23 35 22 53 22L50 32C48 40 44 42 36 42L24 42C17 42 13 38 10 30Z",
+                    "fill": "#791B36"
+                  },
+                  {
+                    "d": "M14 31C25 26 34 25 49 25L47 32C45.8 37 43 39 36 39L24 39C19 39 16 35 14 31Z",
+                    "fill": "#86D8F1"
+                  },
+                  {
+                    "d": "M31.6 31C31.6 26.31 35.05 22.5 39.3 22.5C43.55 22.5 47 26.31 47 31C47 35.69 43.55 39.5 39.3 39.5C35.05 39.5 31.6 35.69 31.6 31Z",
+                    "fill": "#791B36"
+                  },
+                  {
+                    "d": "M39.5 28.8C39.5 27.47 40.57 26.4 41.9 26.4C43.23 26.4 44.3 27.47 44.3 28.8C44.3 30.13 43.23 31.2 41.9 31.2C40.57 31.2 39.5 30.13 39.5 28.8Z",
+                    "fill": "#FFF4D9"
+                  }
+                ]
+              }
+            },
+            "brief": {
+              "sites": {
+                "ray": {
+                  "key": "ray",
+                  "id": "site.donggu.ray",
+                  "zh": "白眼",
+                  "en": "SIDE EYE",
+                  "kind": "眼镜工坊",
+                  "art": "做得起富人太阳镜，也肯修路人镜腿。横向斜瞥的偏心眼珠在极窄切角镜框里，冷浅蓝或骨白配酒红。"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "firstRoll": {
+      "project": "anfu-2036",
+      "site": "site.donggu.oside",
+      "quest": "quest.donggu_first_roll",
+      "spot": "spot.oside.roll_clip",
+      "light": "step.first_roll.light",
+      "hang": "step.first_roll.hang",
+      "cart": "street_cart",
+      "wheel": "street_wheel"
+    },
+    "common": {
+      "object.disc": "盘斜过来，伞撑开了。",
+      "object.sleeve": "封套顶上，第一道签是红的。",
+      "object.display": "盘和封套又凑成了一对。",
+      "object.wait": "等一等，还看不清盘上的图案。"
+    },
+    "speakingSteps": [
+      "step.folio.accept_rain"
+    ],
+    "steps": {
+      "step.count.start": {
+        "activity.confirm": "踩上第一拍",
+        "activity.leave": "先让一让",
+        "activity.pause": "想试的话，从靠街的红记号起步。"
+      },
+      "step.count.finish": {
+        "branch.title": "最后四拍，灯往哪儿走？",
+        "branch.pause": "前四拍走过了。下回从第二道红记号接。",
+        "branch.away": "走远了。回第二道红记号再收灯。"
+      },
+      "step.chalk.borrow": {
+        "activity.confirm": "借半截粉笔",
+        "activity.leave": "先看看"
+      },
+      "step.chalk.draw": {
+        "branch.title": "隔着砖缝，添哪一笔？",
+        "branch.away": "够不着了，回柜台再画。",
+        "branch.pause": "想好怎么画，回柜台就行。"
+      },
+      "step.disc.studio_collab": {
+        "activity.title": "封套上少了半把伞",
+        "activity.hint": "把正片往左推，让两道弧拼成一把伞。",
+        "activity.confirm": "对齐两道弧",
+        "activity.leave": "先搁着"
+      },
+      "step.disc.choose_venue": {
+        "branch.title": "一号盘的首展，你挑哪儿？",
+        "branch.away": "还没签上。回一楼签发台再挑。",
+        "branch.pause": "首展那一栏还空着。"
+      },
+      "step.folio.accept_rain": {
+        "step.blocked": "我想看下雨时，东墙哪一块淋不着。落雨了再来？"
+      },
+      "step.studio.prep_layout": {
+        "activity.title": "折页的东墙",
+        "activity.hint": "摄影刊封面放大，刊名压在檐下那一边。",
+        "activity.confirm": "排成海报",
+        "activity.leave": "先搁着"
+      }
+    },
+    "spots": {
+      "spot.donggu.first_red": {
+        "spot.idle": {
+          "choices": {
+            "quest.donggu_last_count": {
+              "hold": "灯停在桥那头，空出了第一拍。",
+              "cross": "绕了一圈，光又回到起步的地方。"
+            }
+          },
+          "active": {
+            "step.count.finish": "沿脚印往桥边走，到第二道红记号收灯。"
+          },
+          "base": "靠街这一道，是第一拍。"
+        }
+      },
+      "spot.donggu.fifth_red": {
+        "spot.idle": {
+          "choices": {
+            "quest.donggu_last_count": {
+              "hold": "靠桥的那一拍还亮着。",
+              "cross": "回头看，灯在起步的地方等人。"
+            }
+          },
+          "active": {
+            "step.count.start": "这是第五拍。第一拍在靠街的红记号上。"
+          },
+          "base": "这一道是第五拍。"
+        }
+      },
+      "spot.donggu.chalk_price": {
+        "spot.idle": {
+          "choices": {
+            "quest.donggu_cherries": {
+              "stem": "三顶着一根梗，八结了两颗果。",
+              "pair": "底线挑着两颗樱桃，一大一小。"
+            }
+          },
+          "active": {
+            "step.chalk.read": "贴着看没毛病。退到西边檐外试试。"
+          },
+          "base": "柜台上写着 ¥38。"
+        }
+      },
+      "spot.donggu.chalk_read": {
+        "spot.idle": {
+          "choices": {
+            "quest.donggu_cherries": {
+              "stem": "隔条砖缝，两颗樱桃倒长在一根梗上。",
+              "pair": "从这儿看，红线把三和八托到了一起。"
+            }
+          },
+          "active": {
+            "step.chalk.draw": "砖缝把三和八隔开了。回柜台添一笔？",
+            "step.chalk.borrow": "三块？八块？去柜台凑近看看。"
+          },
+          "base": "从街上看，三和八离得真远。"
+        }
+      },
+      "spot.donggu.melt_machine": {
+        "device.busy": "稍等，这支还没挤完。",
+        "device.result": "{flavor}，一支 ¥38。",
+        "spot.idle": "机器暂时没动静。"
+      },
+      "spot.donggu.kickturn": {
+        "device.result": "红板往这边晃，蓝板偏往那边。",
+        "spot.idle": "板子还没动。"
+      },
+      "spot.donggu.eyepiece": {
+        "device.result": "拱桥那头，工作室的窗一层叠一层。"
+      },
+      "spot.oside.turntable": {
+        "spot.idle": {
+          "active": {
+            "step.ray.lens": "封套上有半圈蓝。拿到白眼镜片台试试。",
+            "step.ray.talk_pei": "那一笔，裴烁画灯牌时也用。",
+            "step.oside.talk_zhou": "那声笑，得问周弛。"
+          },
+          "base": "再听一遍，倒像是那声笑起的调。"
+        }
+      },
+      "spot.ray.lens": {
+        "spot.idle": {
+          "active": {
+            "step.oside.flip": "镜片边上有半圈蓝。黑胶税的唱片封套上也有。",
+            "step.ray.talk_pei": "蓝线往上一挑。裴烁知道这一笔。"
+          },
+          "base": "错开一点，蓝线的尾巴就翘起来。"
+        }
+      },
+      "spot.donggu.workdesk": {
+        "spot.idle": {
+          "active": {
+            "step.disc.choose_venue": "盘和封套对齐了。签发台还等着填个地名。",
+            "step.folio.deliver_poster": "海报排好了，可以带回折页了。",
+            "step.disc.darkroom_suji": "封套上只有半把伞。另一半在南岸苏霁手里。"
+          },
+          "base": "这张长桌，摊得开一整张海报。"
+        }
+      },
+      "spot.donggu.disc_delivery": {
+        "spot.idle": {
+          "active": {
+            "step.disc.darkroom_suji": "先拿半张票，过桥找苏霁换正片。",
+            "step.disc.studio_collab": "正片和封套，先在一楼长桌上对一对。"
+          },
+          "base": "一号盘还没签。问问黑胶税的周弛？"
+        },
+        "delivery.again": {
+          "choices": {
+            "quest.donggu_clear_disc": {
+              "oside_window": "签的是黑胶税临街唱片窗。",
+              "darkroom_contact": "签的是九号码头的黑证暗房的灯面。",
+              "current_terrace": "签的是浮标会二楼，蓝梯上去。"
+            }
+          },
+          "base": "一号盘的首展已经签过了。"
+        }
+      },
+      "spot.donggu.disc_display": {
+        "object.away": {
+          "choices": {
+            "quest.donggu_clear_disc": {
+              "darkroom_contact": "窗里那张一号盘，挂在南岸黑证暗房的灯面上了。",
+              "current_terrace": "盘去了浮标会二楼，沿蓝梯上去。"
+            }
+          },
+          "active": {
+            "step.disc.studio_collab": "盘挪到 Kuro Studio 一楼长桌了。",
+            "step.disc.choose_venue": "还没定哪儿展。签发台就在工作室一楼。"
+          },
+          "base": "临街这扇窗，正好搁一张盘。"
+        }
+      },
+      "spot.donggu.darkroom_table": {
+        "object.away": {
+          "choices": {
+            "quest.donggu_clear_disc": {
+              "oside_window": "盘回黑胶税唱片窗了。灯面上还留着一排小照片。",
+              "current_terrace": "盘在浮标会二楼，蓝梯上去。"
+            }
+          },
+          "active": {
+            "step.disc.darkroom_suji": "半张票，正好拿给苏霁看。",
+            "step.disc.studio_collab": "拿上正片，去 Kuro Studio 一楼长桌对封套。",
+            "step.disc.choose_venue": "还差个地名。去工作室一楼签发台填。"
+          },
+          "base": "一排小照片。苏霁在替谁挑片子？"
+        }
+      },
+      "spot.donggu.current_terrace": {
+        "object.away": {
+          "choices": {
+            "quest.donggu_clear_disc": {
+              "oside_window": "临河六个座，想看那张盘得去黑胶税唱片窗。",
+              "darkroom_contact": "一号盘在九号码头的暗房的灯面上，盘和封套分开摆。"
+            }
+          },
+          "active": {
+            "step.disc.choose_venue": "这儿放得下。要定这里，得回工作室一楼签个字。"
+          },
+          "base": "沿栏杆数过去，六个座都朝着河。"
+        }
+      },
+      "spot.folio.delivery_east": {
+        "spot.idle": {
+          "active": {
+            "step.studio.prep_layout": "先在 Kuro Studio 一楼长桌排好海报。"
+          },
+          "base": "这面墙淋不淋雨？下雨时问问沈老板。"
+        },
+        "delivery.again": "海报就在东墙，站远点能看全。"
+      },
+      "spot.folio.display_east": {
+        "display.name": "折页 · 摄影刊小展",
+        "display.empty": "东墙空着，正好有一张海报那么宽。",
+        "display.view": "摄影刊的封面放大了，隔着街也看得清。"
+      },
+      "spot.donghu.board": {
+        "display.empty": "潮汐板上还没写今天的水位。"
+      },
+      "spot.oside.roll_clip": {
+        "branch.title": "黑胶税 × 黑证暗房首展，哪张朝街？",
+        "branch.leave": "先搁这儿",
+        "branch.pause": "两张小样还夹在灯下。",
+        "branch.away": "要换灯片，得回唱片店的送货口。",
+        "roll.label": {
+          "choices": {
+            "quest.donggu_first_roll": {
+              "street_cart": "读送货单",
+              "street_wheel": "读送货单"
+            }
+          },
+          "active": {
+            "step.first_roll.hang": "挑一张朝街"
+          },
+          "base": "松开红夹子"
+        },
+        "spot.idle": {
+          "choices": {
+            "quest.donggu_first_roll": {
+              "street_cart": "周弛在送货单上补了一行。演奏，右前轮。",
+              "street_wheel": "车把上的白胶布是送货师傅贴的。他说，上回收工，推了辆别人的。"
+            }
+          },
+          "base": "周弛在送货单上补了一行。演奏，右前轮。"
+        }
+      },
+      "spot.oside.roll_caption": {
+        "spot.idle": {
+          "choices": {
+            "quest.donggu_first_roll": {
+              "street_cart": "苏霁的题签。「首展第一位到场的，早上六点半，带了四箱唱片。」",
+              "street_wheel": "周弛的题签。「有人问转速。刚沿街推了一趟，得看谁推。」"
+            }
+          },
+          "active": {
+            "step.first_roll.hang": "周弛把两张小样都留在了送货口。"
+          },
+          "base": "首展的灯片还没到。咦，送货单上写着「后门已收」。"
+        }
+      },
+      "spot.donggu.tilt_pair": {
+        "branch.title": "样鞋一双 ¥1680。今天橱窗怎么搭？",
+        "branch.leave": "照旧摆着",
+        "branch.away": "走远了。回右窗前的红线再摆。",
+        "spot.idle": "一只红，一只蓝。"
+      }
+    },
+    "residents": {
+      "npc.mi_ke": {
+        "person.chat": {
+          "completed": {
+            "step.count.finish": "{line}"
+          },
+          "active": {
+            "step.count.finish": "走到第二道红记号，再让灯接着走。"
+          },
+          "base": "{defaultLine}"
+        },
+        "person.return": {
+          "choices": {
+            "quest.donggu_last_count": {
+              "hold": "余晃问我是不是忘词了。我说，你倒给我写两句啊。",
+              "cross": "灯回来接我，我又让它先走。排了半天，谁都没下台。"
+            }
+          },
+          "base": "{line}"
+        }
+      },
+      "npc.yu_huang": {
+        "person.chat": {
+          "choices": {
+            "quest.donggu_last_count": {
+              "hold": "那盏留在桥边的灯，收线的时候我总绕着它走。",
+              "cross": "收线收了一半，灯回头了。我也只好往回放。"
+            }
+          },
+          "active": {
+            "step.count.finish": "别等我喊。第二道红记号那儿，灯听你的。"
+          },
+          "base": "{defaultLine}"
+        }
+      },
+      "npc.ke_he": {
+        "person.return": {
+          "choices": {
+            "quest.donggu_cherries": {
+              "stem": "刚有人要我把那根梗也挤上去。我说我这支是粉笔。",
+              "pair": "又有人照着你画的点，一大一小。我给他指了指旁边的机器。"
+            }
+          },
+          "base": "{line}"
+        }
+      },
+      "npc.su_ji": {
+        "person.chat": {
+          "choices": {
+            "quest.donggu_clear_disc": {
+              "oside_window": "我站在唱片窗外头，跟盘上的伞合了张影。",
+              "darkroom_contact": "我在暗房看了半天。盘是圆的，封套上的雨倒全下斜了。",
+              "current_terrace": "我去蓝梯上看了一回，盘里又多了一条河。"
+            }
+          },
+          "base": "{line}"
+        },
+        "person.return": {
+          "completed": {
+            "step.disc.choose_venue": "我又洗了一张。周弛低头擦鞋，耳机差点掉进水里。"
+          },
+          "base": "{line}"
+        }
+      },
+      "npc.zhou_chi": {
+        "person.return": {
+          "choices": {
+            "quest.donggu_clear_disc": {
+              "oside_window": "有人隔着唱片窗跟我借伞。你说，我递盘还是递封套？",
+              "darkroom_contact": "苏霁说，暗房里那张盘比我本人上相。",
+              "current_terrace": "他们听完盘回来问我，河上那声汽笛也算 B 面吗？"
+            }
+          },
+          "base": "{line}"
+        }
+      }
+    }
+  },
+  "bundleHash": "832f867f4c8c20309d4259d3c1b16bf4ec9f443d370f1a875fcae0890543da2a",
+  "stats": {
+    "faceCount": 6,
+    "siteCount": 14,
+    "doorCount": 5,
+    "placedAssetCount": 1,
+    "residentCount": 9,
+    "actionCount": 18,
+    "spotCount": 22,
+    "questCount": 7,
+    "stepCount": 20,
+    "contentBytes": 83375,
+    "assetRefCount": 55,
+    "reusedAssetPackBytes": 38031933
+  }
+}

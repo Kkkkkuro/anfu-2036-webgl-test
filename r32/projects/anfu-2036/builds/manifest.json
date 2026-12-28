@@ -1,0 +1,20 @@
+{
+  "engineName": "Kuro Studio Workspace Engine",
+  "activeVersion": "v10-595e8ca3",
+  "previousVersion": null,
+  "builds": [
+    {
+      "contentVersion": "v10-595e8ca3",
+      "builtAt": "2026-12-28T08:26:55.303Z",
+      "draftHash": "595e8ca3143f78e8810b05e496b6be0ab598315d924b812fb1224aeb522ebcf2",
+      "assetPackHash": "0352f95cfd35fefeb51e8c07fd5c27f42ea7227d8a357a2bbfc7f76996bb47a8",
+      "bundleHash": "832f867f4c8c20309d4259d3c1b16bf4ec9f443d370f1a875fcae0890543da2a",
+      "label": "东谷 · 两岸共享路面与连续步行",
+      "contentBytes": 83375,
+      "siteCount": 14,
+      "spotCount": 22,
+      "questCount": 7,
+      "stepCount": 20
+    }
+  ]
+}
