@@ -1,0 +1,20 @@
+{
+  "engineName": "Kuro Studio Workspace Engine",
+  "activeVersion": "v6-d2f5f9c4",
+  "previousVersion": null,
+  "builds": [
+    {
+      "contentVersion": "v6-d2f5f9c4",
+      "builtAt": "2026-12-27T18:48:21.486Z",
+      "draftHash": "d2f5f9c47360ae054dc1c4a8f3dd1c950e77dac6c53390473689f375208aef90",
+      "assetPackHash": "0352f95cfd35fefeb51e8c07fd5c27f42ea7227d8a357a2bbfc7f76996bb47a8",
+      "bundleHash": "fffaf27394a3f16751402112d03f0251b208a4abd699b0a4aada90b480191d82",
+      "label": "东谷工作室入口、印场后场和街区合版",
+      "contentBytes": 83133,
+      "siteCount": 14,
+      "spotCount": 22,
+      "questCount": 7,
+      "stepCount": 20
+    }
+  ]
+}

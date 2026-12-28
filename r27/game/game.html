@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <link rel="icon" href="data:," />
+    <title>ANFU // 2036 东谷中心区与六面全城 · Kuro Studio Workspace Engine</title>
+    <script type="module" crossorigin src="./assets/game-SWtpKlQn.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three-DhYI5_qo.js">
+    <link rel="modulepreload" crossorigin href="./assets/engine-core-jTKMUPhe.js">
+    <link rel="modulepreload" crossorigin href="./assets/pack-codec-BGUWUocE.js">
+    <link rel="stylesheet" crossorigin href="./assets/game-DK2pIU4j.css">
+    <meta name="kswe-workbench-assets" content="kswb-common-Cl6_qFwq.js kswb-eyewear-CjSjJMty.js kswb-lamp-Bjj-JAVC.js kswb-ui-BQTvt3w8.css kswb-ui-DGD3EoZv.js" />
+  <meta name="kswe-default-project" content="anfu-2036" />
+  <meta name="kswe-export-mode" content="standalone" />
+</head>
+  <body>
+    <div id="game-app" class="game-shell">
+      <div id="game-viewport" class="game-viewport"></div>
+
+      <header class="game-hud-top">
+        <div class="game-place">
+          <strong id="game-place-name">加载中…</strong>
+          <span id="game-clock" class="pill" data-testid="game-clock">10:30</span>
+          <span id="game-face" class="pill" data-testid="game-face">F1</span>
+        </div>
+        <div class="game-top-btns">
+          <button id="game-btn-map" data-testid="game-btn-map" aria-label="地点">地点</button>
+          <button id="game-btn-proj" data-testid="game-btn-proj" aria-label="球面切换">球面</button>
+          <button id="game-btn-view" data-testid="game-btn-view" hidden>剖视 ⇄ 整楼</button>
+          <button id="game-btn-sound" data-testid="game-btn-sound" aria-label="声音">声音: 开</button>
+        </div>
+      </header>
+
+      <aside id="game-quest-pill" class="game-quest-pill" data-testid="game-quest-pill">
+        <button id="game-quest-toggle" data-testid="game-quest-toggle" class="quest-toggle-btn">手记</button>
+        <div id="game-quest-body" class="game-quest-body" hidden></div>
+      </aside>
+
+      <div id="game-map-drawer" class="game-map-drawer" data-testid="game-map-drawer" hidden>
+        <div class="drawer-head">
+          <span>到哪里去</span>
+          <button id="game-map-close">关闭</button>
+        </div>
+        <div id="game-map-list" class="drawer-list"></div>
+      </div>
+
+      <div id="game-thumb-actions" class="thumb-actions" data-testid="game-thumb-actions">
+        <button id="game-btn-ride" data-testid="game-btn-ride" class="thumb-btn">骑行</button>
+        <button id="game-btn-interact" data-testid="game-btn-interact" class="thumb-btn primary" hidden>互动</button>
+      </div>
+
+      <div id="game-feedback" class="game-feedback" data-testid="game-feedback" hidden></div>
+
+      <div id="game-activity-modal" class="modal-backdrop" data-testid="game-activity-modal" hidden>
+        <div class="modal-card">
+          <h3 id="game-activity-title"></h3>
+          <p id="game-activity-hint"></p>
+          <div class="modal-actions">
+            <button id="game-activity-cancel" data-testid="game-activity-cancel">先放下</button>
+            <button id="game-activity-confirm" data-testid="game-activity-confirm" class="primary">就这样</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
