@@ -1,0 +1,299 @@
+{
+  "Vinyl": {
+    "id": "dg_vinyl",
+    "name": "周弛",
+    "pack": "Vinyl.pack",
+    "schedule": "Vinyl-play.json",
+    "parent": null,
+    "baseRows": 204,
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "clips": {
+      "Idle": {
+        "start": 78,
+        "end": 78,
+        "min": 78,
+        "max": 78,
+        "keys": 2,
+        "seconds": 1.0,
+        "file": "Vinyl.pack"
+      },
+      "Walk": {
+        "start": 5,
+        "end": 5,
+        "min": 0,
+        "max": 77,
+        "keys": 79,
+        "seconds": 3.250014716428294,
+        "file": "Vinyl.pack"
+      },
+      "ToeTap": {
+        "start": 78,
+        "end": 78,
+        "min": 78,
+        "max": 87,
+        "keys": 19,
+        "seconds": 0.74,
+        "file": "Vinyl.pack"
+      },
+      "WipeSleeve": {
+        "start": 78,
+        "end": 78,
+        "min": 78,
+        "max": 203,
+        "keys": 298,
+        "seconds": 5.04,
+        "file": "Vinyl.pack"
+      },
+      "CheckSleeve": {
+        "start": 78,
+        "end": 78,
+        "min": 78,
+        "max": 139,
+        "keys": 107,
+        "seconds": 3.17,
+        "file": "Vinyl.pack"
+      },
+      "CueListen": {
+        "start": 204,
+        "end": 303,
+        "min": 204,
+        "max": 303,
+        "keys": 100,
+        "seconds": 3.3,
+        "file": "Vinyl-CueListen.ocv2.gz"
+      }
+    }
+  },
+  "Pei": {
+    "id": "dg_lamp",
+    "name": "裴烁",
+    "pack": "Pei.pack",
+    "schedule": "Pei-play.json",
+    "parent": null,
+    "baseRows": 179,
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "clips": {
+      "Idle": {
+        "start": 78,
+        "end": 78,
+        "min": 78,
+        "max": 78,
+        "keys": 2,
+        "seconds": 1.0,
+        "file": "Pei.pack"
+      },
+      "Walk": {
+        "start": 5,
+        "end": 5,
+        "min": 0,
+        "max": 77,
+        "keys": 79,
+        "seconds": 3.249991224066077,
+        "file": "Pei.pack"
+      },
+      "TurnMarker": {
+        "start": 78,
+        "end": 78,
+        "min": 78,
+        "max": 178,
+        "keys": 162,
+        "seconds": 3.82,
+        "file": "Pei.pack"
+      },
+      "SightStroke": {
+        "start": 179,
+        "end": 293,
+        "min": 179,
+        "max": 293,
+        "keys": 115,
+        "seconds": 3.8,
+        "file": "Pei-SightStroke.ocv2.gz"
+      }
+    }
+  },
+  "Paper": {
+    "id": "dg_paper",
+    "name": "苏霁",
+    "pack": "Paper.pack",
+    "schedule": "Paper-play.json",
+    "parent": null,
+    "baseRows": 143,
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "clips": {
+      "Idle": {
+        "start": 78,
+        "end": 78,
+        "min": 78,
+        "max": 78,
+        "keys": 2,
+        "seconds": 1.0,
+        "file": "Paper.pack"
+      },
+      "Walk": {
+        "start": 1,
+        "end": 1,
+        "min": 0,
+        "max": 77,
+        "keys": 79,
+        "seconds": 3.249995620752205,
+        "file": "Paper.pack"
+      },
+      "CheckNegative": {
+        "start": 78,
+        "end": 78,
+        "min": 78,
+        "max": 142,
+        "keys": 131,
+        "seconds": 3.52,
+        "file": "Paper.pack"
+      },
+      "FindLight": {
+        "start": 143,
+        "end": 242,
+        "min": 143,
+        "max": 242,
+        "keys": 100,
+        "seconds": 3.3,
+        "file": "Paper-FindLight.ocv2.gz"
+      }
+    }
+  },
+  "Ke": {
+    "id": "dg_ke",
+    "name": "柯禾",
+    "pack": "Ke.pack",
+    "schedule": "Ke-play.json",
+    "parent": "Vinyl",
+    "baseRows": 79,
+    "scale": [
+      0.89,
+      0.9371428571428572,
+      0.9371428571428572
+    ],
+    "clips": {
+      "Idle": {
+        "start": 78,
+        "end": 78,
+        "min": 78,
+        "max": 78,
+        "keys": 2,
+        "seconds": 1.0,
+        "file": "Ke.pack"
+      },
+      "Walk": {
+        "start": 5,
+        "end": 5,
+        "min": 0,
+        "max": 77,
+        "keys": 79,
+        "seconds": 2.5187248249797083,
+        "file": "Ke.pack"
+      },
+      "CheckGlare": {
+        "start": 79,
+        "end": 202,
+        "min": 79,
+        "max": 202,
+        "keys": 124,
+        "seconds": 4.1,
+        "file": "Ke-CheckGlare.ocv2.gz"
+      }
+    }
+  },
+  "Yu": {
+    "id": "dg_yu",
+    "name": "余晃",
+    "pack": "Yu.pack",
+    "schedule": "Yu-play.json",
+    "parent": "Vinyl",
+    "baseRows": 79,
+    "scale": [
+      1.1,
+      1.062857142857143,
+      1.062857142857143
+    ],
+    "clips": {
+      "Idle": {
+        "start": 78,
+        "end": 78,
+        "min": 78,
+        "max": 78,
+        "keys": 2,
+        "seconds": 1.0,
+        "file": "Yu.pack"
+      },
+      "Walk": {
+        "start": 5,
+        "end": 5,
+        "min": 0,
+        "max": 77,
+        "keys": 79,
+        "seconds": 3.2731904166085393,
+        "file": "Yu.pack"
+      },
+      "SightLight": {
+        "start": 79,
+        "end": 211,
+        "min": 79,
+        "max": 211,
+        "keys": 133,
+        "seconds": 4.4,
+        "file": "Yu-SightLight.ocv2.gz"
+      }
+    }
+  },
+  "Mi": {
+    "id": "dg_mi",
+    "name": "米珂",
+    "pack": "Mi.pack",
+    "schedule": "Mi-play.json",
+    "parent": "Vinyl",
+    "baseRows": 79,
+    "scale": [
+      0.91,
+      0.9771428571428571,
+      0.9771428571428571
+    ],
+    "clips": {
+      "Idle": {
+        "start": 78,
+        "end": 78,
+        "min": 78,
+        "max": 78,
+        "keys": 2,
+        "seconds": 1.0,
+        "file": "Mi.pack"
+      },
+      "Walk": {
+        "start": 5,
+        "end": 5,
+        "min": 0,
+        "max": 77,
+        "keys": 79,
+        "seconds": 3.1287232956239523,
+        "file": "Mi.pack"
+      },
+      "MarkCounts": {
+        "start": 79,
+        "end": 211,
+        "min": 79,
+        "max": 211,
+        "keys": 133,
+        "seconds": 4.4,
+        "file": "Mi-MarkCounts.ocv2.gz"
+      }
+    }
+  }
+}
